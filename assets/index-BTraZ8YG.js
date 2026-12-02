@@ -1,0 +1,784 @@
+(function(){const t=document.createElement("link").relList;if(t&&t.supports&&t.supports("modulepreload"))return;for(const l of document.querySelectorAll('link[rel="modulepreload"]'))h(l);new MutationObserver(l=>{for(const d of l)if(d.type==="childList")for(const b of d.addedNodes)b.tagName==="LINK"&&b.rel==="modulepreload"&&h(b)}).observe(document,{childList:!0,subtree:!0});function n(l){const d={};return l.integrity&&(d.integrity=l.integrity),l.referrerPolicy&&(d.referrerPolicy=l.referrerPolicy),l.crossOrigin==="use-credentials"?d.credentials="include":l.crossOrigin==="anonymous"?d.credentials="omit":d.credentials="same-origin",d}function h(l){if(l.ep)return;l.ep=!0;const d=n(l);fetch(l.href,d)}})();const f={gameTitle:"아이실드 21 : 택티컬 풋볼 매니저",shortTitle:"아이실드 21",heroHeadline:"0.1초를 꺾는 광속의 필드.",heroDescription:"11 vs 11 실시간 미식축구와 수비 히트스틱·볼호크·위장 전술, 상대 감독 AI 작전 간파 카운터, 빅플레이 슬로우·줌인 리플레이, 드림 매치 관전 & 로컬 2P 대전, 원작 무보컬 BGM 16곡 & OP/ED 9곡 오프라인 완전 내장 사운드트랙, 1~37권 전면 개편 15챕터 만화 스토리(★45), 42팀 871명 감독 커리어를 한 번에 담았습니다.",latestVersion:"v0.4.0",dmgDirectUrl:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-0.4.0-arm64.dmg",dmgFilename:"Eyeshield21-TacticalManager-0.4.0-arm64.dmg",winSetupUrl:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-Setup-0.4.0-x64.exe",winSetupFilename:"Eyeshield21-TacticalManager-Setup-0.4.0-x64.exe",apkDirectUrl:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-0.4.0-android.apk",apkFilename:"Eyeshield21-TacticalManager-0.4.0-android.apk",gatekeeperCmd:'xattr -cr "/Applications/EYESHIELD 21.app"',legalNotice:"비공식 팬메이드 프로젝트 · Eyeshield 21 © Riichiro Inagaki, Yusuke Murata / Shueisha"},xe=[{id:"football-iq-ai",pillLabel:"NEW · 전술 이해도 6성향 AI",pillTone:"crimson",title:"살아 숨 쉬는 캐릭터별 두뇌 격차",description:"천재 지략가(히루마·유키미츠·키드·마루코)는 트릭·펌프페이크를 0.26초 만에 간파하고 예측 길목 차단과 빈 공간 옵션 루트를 자동 수행합니다. 반면 단세포 직진형(오타와라·가오우)과 풋볼 초짜(타키·봄 세나)는 페이크에 헛걸음하거나 지각 출발하며, 스토리 진행과 전술 미팅 훈련으로 이해도가 성장합니다."},{id:"sakuga-cutin-112",pillLabel:"사쿠가 연출 · 112종 완비",pillTone:"gold",title:"정발 리마스터 대사 & 광속 필드 VFX",description:"대원씨아이 정발 단행본 명대사와 캐릭터 고유 어조로 112종 필살기 대사를 전면 리마스터했습니다. 소속팀 배너·방사형 만화 집중선·번개 레일 컷인과 함께, 필드 위 4~5중 속도 잔상·V-웨이크 충격파·데빌 레이저 이중 나선 탄도가 실시간으로 터집니다."},{id:"canon-story-15",pillLabel:"NEW · 스토리 캠페인 ★45",pillTone:"crimson",title:"원작 호흡 만화 스토리 15챕터 & 2단계 입문 튜토리얼",description:"데이몬 하천부지 기초 실습에서 코이가하마전 종료 9초 전 결승 킥오프 리턴으로 직결되는 1장 2단계 정통 진행부터 37권 에필로그까지, 와이드 만화 스플래시 컷·속마음 점선 말풍선·물리 의성어·슬림 1줄 코칭으로 몰입감 있게 구성했습니다."},{id:"dynasty-career",pillLabel:"감독 커리어 · 42팀 871명",pillTone:"gold",title:"시즌 다이나스티 & 비기 전수 · 전술 육성",description:"42개 고교·대표팀 871명 풀 로스터로 봄 대회→여름 합숙→추계→관동→크리스마스 볼을 제패하세요. 졸업·신입 스카우트·히루마 협박 수첩 영입, 1:1 비기 전수 멘토링, 벤치·40야드·전술 미팅 3대 훈련과 풀오토 감독 지휘(AI) 모드를 모두 지원합니다."},{id:"hybrid-soundtrack",pillLabel:"오디오 · 원작 25곡 오프라인 내장",pillTone:"crimson",title:"무보컬 원작 BGM 16곡 팀·상황별 자동 전환 & OP/ED 9선",description:"유튜브 광고·지연 없이 원작 사운드트랙 25곡을 완전 내장했습니다. 플레이 중에는 타이틀(Deimon Devil Bats) · 일반전(Deimon II) · 오죠(Oujo I·II) · 세이부(Wild Gunmans) · 신류지(Agon) · 데스마치 · 클러치(Musashi) 등 16곡 무보컬 BGM이 자동 크로스페이드되며, 승리(Run to Win!) 등 OP/ED 9곡과 커스텀 유튜브도 지원합니다."},{id:"endgame-modes",pillLabel:"엔드게임 · 5대 모드",pillTone:"default",title:"클러치 12선 · 2,000km 데스마치 · 일일 챌린지",description:"원작 절체절명 승부처를 재현한 S/A/B 랭크 클러치 시나리오 12종, 피로도를 관리하며 42팀 연전에 도전하는 2,000km 데스마치 서바이벌(보급 특전 8종), 매일 시드가 바뀌는 일일 전술 챌린지, 112종 도감 & 30종 업적으로 끝없는 도전을 이어갑니다."}],Q=[{id:"trailer-1080p",title:"공식 대표 트레일러 (16:9 풀HD)",subtitle:"초직관 5키(Q·E·A·S·D) 11 vs 11 실플레이 · 정발 112종 컷인 · 1~37권 전면 개편 스토리 15챕터 & 크리스마스 볼 터치다운",duration:"00:31",aspect:"16/9",tag:"대표 트레일러",localSrc:"./media/trailer_31s_1080p.mp4",youtubeId:"pjWFmug5nX4",poster:"./media/poster_opening.jpg",publishedAt:"2026. 11. 27."},{id:"trailer-shorts",title:"유튜브 쇼츠 세로 프리뷰 (9:16)",subtitle:"모바일 쇼츠 비율에 맞춰 초직관 5키 실플레이, 112종 한글 컷인, 개편 스토리 만화 컷을 압축 편집한 세로 영상",duration:"00:31",aspect:"9/16",tag:"쇼츠 버전",localSrc:"./media/trailer_31s_shorts.mp4",youtubeId:"7uLpNN_tytw",poster:"./media/shot_cutin_d4d.jpg",publishedAt:"2026. 11. 27."},{id:"shorts-01-controls",title:"쇼츠 01 · 초직관 5키(Q·E·A·S·D) 조작 & 실전 룰 가이드",subtitle:"방향키 이동 · E 전력질주 · Q 전환 · A+방향키 필살기 · S/E+S 패스 · 4번 안에 10야드 & 터치다운 해설",duration:"00:23",aspect:"9/16",tag:"조작 가이드",localSrc:"./media/shorts_01_controls.mp4",youtubeId:"tlSvGGNCX68",poster:"./media/poster_shorts_01.jpg",publishedAt:"2026. 11. 27."},{id:"shorts-02-specials",title:"쇼츠 02 · 대원씨아이 정발 고증 필살기 한글 컷인 112종",subtitle:"데빌 배트 고스트 · 데빌 레이저 불릿 · 트라이던트 태클 · 극한의 임펄스 · 데빌 4 디멘션 & 도감 수집 해설",duration:"00:25",aspect:"9/16",tag:"필살기 도감",localSrc:"./media/shorts_02_specials.mp4",youtubeId:"HlBl9BNSO1M",poster:"./media/poster_shorts_02.jpg",publishedAt:"2026. 11. 27."},{id:"shorts-03-story-manager",title:"쇼츠 03 · 정발 1~37권 전면 개편 스토리 15챕터 & 42팀 감독 커리어",subtitle:"네모칸 리터칭 만화 컷 & 히루마 코칭, 2,000km 데스마치, 42팀 871명 로스터·멘토링·다이너스티 해설",duration:"00:23",aspect:"9/16",tag:"스토리·감독",localSrc:"./media/shorts_03_story_manager.mp4",youtubeId:"2XPdru2YZPI",poster:"./media/poster_shorts_03.jpg",publishedAt:"2026. 11. 27."}],be=[{id:"windows-exe",platformKey:"windows",platformLabel:"Windows EXE",badge:"WINDOWS 64-BIT",title:"Windows 설치형 · 포터블 (.exe)",version:"v0.4.0",sizeText:"Setup 173 MB · Portable 161 MB",summary:"하프타임 라커룸 작전 미팅 · 원작 중계진(히라라·쿠마부쿠로) 라이브 실황 · 0.1초 광속 방향 카운터 · 나만의 커스텀 올스타 팀 저장 & 실전 출전 및 원작 25곡 사운드트랙이 담긴 Windows PC용 실행 파일 2종입니다.",image:"./media/shot_gameplay.jpg",actionLabel:"설치형 받기",actionHref:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-Setup-0.4.0-x64.exe",downloadFilename:"Eyeshield21-TacticalManager-Setup-0.4.0-x64.exe",secondaryAction:{label:"포터블 받기",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-Portable-0.4.0-x64.exe",downloadFilename:"Eyeshield21-TacticalManager-Portable-0.4.0-x64.exe"},external:!1,requirement:"Windows 10 / 11 (x64)"},{id:"macos-dmg",platformKey:"macos",platformLabel:"macOS DMG",badge:"MACOS APPLE SILICON",title:"macOS 설치용 앱 (DMG)",version:"v0.4.0",sizeText:"173 MB",summary:"하프타임 라커룸 작전 미팅 · 원작 중계진(히라라·쿠마부쿠로) 라이브 실황 · 0.1초 광속 방향 카운터 · 나만의 커스텀 올스타 팀 저장 & 실전 출전 및 원작 25곡 사운드트랙이 완비된 macOS(M1~M4) 전용 단독 설치 패키지입니다.",image:"./media/shot_cutin_d4d.jpg",actionLabel:"DMG 받기",actionHref:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-0.4.0-arm64.dmg",downloadFilename:"Eyeshield21-TacticalManager-0.4.0-arm64.dmg",external:!1,requirement:"macOS 12+ (Apple Silicon)"},{id:"android-apk",platformKey:"android",platformLabel:"Android APK",badge:"ANDROID MOBILE",title:"Android 모바일 앱 (.apk)",version:"v0.4.0",sizeText:"62 MB",summary:"하프타임 라커룸 작전 미팅 · 원작 중계진 라이브 카이론(390px 무겹침) · 0.1초 광속 4방향 터치 카운터 · 커스텀 올스타 팀 저장 & 원작 25곡 오프라인 사운드트랙이 내장된 서명 APK입니다.",image:"./media/shot_cutin_ghost.jpg",actionLabel:"APK 받기",actionHref:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-0.4.0-android.apk",downloadFilename:"Eyeshield21-TacticalManager-0.4.0-android.apk",external:!1,requirement:"Android 7.0+ (서명 APK)"},{id:"web-build",platformKey:"web",platformLabel:"Web 브라우저",badge:"WEB PREVIEW",title:"웹 브라우저 실시간 플레이",version:"v0.4.0",sizeText:"즉시 실행 (세이브 파일/코드 연동)",summary:"하프타임 라커룸·원작 중계석·0.1초 광속 카운터·커스텀 올스타 팀 3슬롯을 브라우저에서 즉시 플레이하고, .es21save.json / ES21:... 코드로 PC 설치앱·모바일과 그대로 연동할 수 있습니다.",image:"./media/shot_td.jpg",actionLabel:"웹으로 실행",actionHref:"./play/",external:!0,requirement:"Chrome · Safari · Edge · 모바일 지원"}],V=[{id:"cutin-d4d",title:"성야의 오의 · 데빌 4 디멘션",caption:"원작 정발판 호흡 그대로 다듬은 112종 필살기 대사와 만화 집중선·번개 레일 사쿠가 컷인 연출",image:"./media/shot_cutin_d4d.jpg"},{id:"cutin-ghost",title:"광속 돌파 · 데빌 배트 고스트",caption:"0.1초 타이밍을 가르는 잔상 돌파와 소속팀 표기·전면 개편 대사가 적용된 사쿠가 한글 컷인 시스템",image:"./media/shot_cutin_ghost.jpg"},{id:"gameplay-11v11",title:"11 vs 11 실시간 광속 전술 필드",caption:"캐릭터별 전술 이해도(페이크 간파/낚임·예측 추격·옵션 루트) AI + 4중 속도 잔상 · 초직관 5키 필드",image:"./media/shot_gameplay.jpg"},{id:"snowy-td",title:"크리스마스 볼 · 기적의 터치다운",caption:"눈 내리는 결승 구장 위에서 9곡 BGM·애니 OST 쥬크박스와 함께 터지는 역전 터치다운 연출",image:"./media/shot_td.jpg"},{id:"canon-story",title:"원작 호흡 만화 스토리 15챕터 & 2단계 입문 튜토리얼 (★45)",caption:"와이드 스플래시 만화 컷 · 속마음 점선 말풍선 · 하천부지 기초 실습 → 코이가하마 종료 9초 전 결승 킥오프 리턴",image:"./media/shot_story.jpg"},{id:"key-visual",title:"데이몬 데빌 배츠 키비주얼 (v0.4.0)",caption:"하프타임 라커룸 작전 미팅 · 원작 중계진(히라라·쿠마부쿠로) · 0.1초 광속 방향 카운터 · 나만의 커스텀 올스타 팀 저장이 적용된 v0.4.0 최신 빌드",image:"./media/shot_start.jpg"}],Y=[{version:"v0.4.0",date:"2026. 12. 02.",isLatest:!0,platform:"Win .exe · macOS .dmg · Android .apk · Mobile/PC Web",sizeText:"EXE 173 MB / DMG 173 MB / APK 62 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-0.4.0-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.4.0-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-Setup-0.4.0-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.4.0-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-Portable-0.4.0-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.4.0-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.4.0/Eyeshield21-TacticalManager-0.4.0-android.apk",filename:"Eyeshield21-TacticalManager-0.4.0-android.apk"}],highlights:["하프타임 라커룸 작전 미팅(HALFTIME): Q2 종료 시 전용 도트 라커룸 배경(bg_locker_room.png)과 전반 스탯·MVP·원작 스토리 Q3 교체 예고(무사시 복귀·유키미츠 데뷔 등)를 확인하고 3대 후반 작전(⚡ 광속 속공 · 🛡️ 철벽 수비 · 😈 변칙 트릭)을 선택해 후반 킥오프에 돌입","원작 중계석 라이브 카이론(히라라 & 쿠마부쿠로): TD·빅플레이·턴오버·0.1초 카운터·하프타임 분기점마다 원작 중계진(kumabukuro.png)의 실시간 2단 실황/해설 카이론이 데스크톱·모바일(390px) HUD와 겹침 없이 출력되며, 설정 드로어에서 ON/OFF 영구 저장 지원","0.1초 광속 방향 카운터(REFLEX_COUNTER): 세나 vs 신·아곤·야마토 등 라이벌 돌파 대결 시 분할 화면 슬로우모션 0.10초 방향 카운터가 발동하며, 키보드·WASD·모바일 4방향 터치 버튼으로 완벽 역전 돌파(WHOOSH!! · 0.1s COUNTER!!) 구현","나만의 커스텀 올스타 팀 저장 & 실전 출전: 드림팀 스튜디오에서 팀명·약칭·유니폼 컬러·엠블럼·로스터를 3개 슬롯(CustomAllStarStore)에 저장하고 세이브 파일/코드(.es21save.json / ES21:...)로 연동하며, 빠른 경기에서 커스텀 스코어보드·엔드존 페인트·스프라이트 컬러로 즉시 출전 가능"]},{version:"v0.3.34",date:"2026. 12. 02.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Mobile/PC Web",sizeText:"EXE 172 MB / DMG 173 MB / APK 62 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.34/Eyeshield21-TacticalManager-0.3.34-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.34-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.34/Eyeshield21-TacticalManager-Setup-0.3.34-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.34-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.34/Eyeshield21-TacticalManager-Portable-0.3.34-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.34-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.34/Eyeshield21-TacticalManager-0.3.34-android.apk",filename:"Eyeshield21-TacticalManager-0.3.34-android.apk"}],highlights:["전 모드·전 스크립트 전수 점검 마감: 회피 개인기(evadeSkillTimer) 및 히트스틱 펌블 판정 순서 교정, 연장전·에어리얼 클래시 터치백 정비, 60야드 매그넘 FG_KICK 실시간 바늘 가동·[S] 키 누수 차단·오죠 매그넘 존 활성화, PLAY_OVER 허리업 및 터치 전술 버튼 클릭(pointer-events) 복구 완료","한국 정발판 영문 만화 의성어 전면 통일: 마스코트 클래시(DOOOOM!! · YA-HAAAA!! · KRAKOOM!!), 스토리 15챕터 만화 컷(STEP... · FLASH!! · BOOM!! · DASH!!), 실시간 필드 SFX(YA-HA!! · MAGNUM 60!! · BAM!! · ZAP!!)를 흰색 외곽선+흑색 림 무라타 코믹 스타일로 통일","세이브·다이너스티·UI/UX & 모바일·macOS 완성: SaveManager 실제 스토리 진행도/이어하기 연동, 다이너스티 실시간 canonOverrides 반영, 업데이트 드로어 HTML 서식화, 스쿼드 모달 16열·로컬 2P 키캡 무잘림, 모바일 세로(390×844) 레이아웃 및 macOS Edit 메뉴 정비"]},{version:"v0.3.33",date:"2026. 12. 02.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Mobile/PC Web",sizeText:"EXE 172 MB / DMG 173 MB / APK 62 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.33/Eyeshield21-TacticalManager-0.3.33-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.33-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.33/Eyeshield21-TacticalManager-Setup-0.3.33-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.33-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.33/Eyeshield21-TacticalManager-Portable-0.3.33-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.33-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.33/Eyeshield21-TacticalManager-0.3.33-android.apk",filename:"Eyeshield21-TacticalManager-0.3.33-android.apk"}],highlights:["조작·패스·수비 실전 개편: E+D 타임아웃 오작동 제거(전용 [T] 분리), 라이브 포켓 [1~4] 아이콘 즉시 패스, FC식 수비 [W] 볼호크·[S] 스와트 DB 고정 분리, 공중 1:1 경합(Aerial Clash), 프리스냅 핫루트([H])·데빌즈 블러프·허리업/스파이크·수비 시프트, 쿼터 길이(1:30/2:00/3:00) 및 비정지 컴팩트 컷인 모드 추가","60야드 매그넘·무라타 만화 의성어·타이트 카메라: 무사시 55~60야드 매그넘 존·실시간 풍향/풍속 물리·[A] 오버드라이브, 드라이브 기세(모멘텀) 게이지, 필드 무라타풍 만화 의성어(야하!! 등) 및 상단 리시버 짤림 없는 타이트 필드 카메라 적용","아이실드 21 원작 고증 & 월간 아메풋: 1장 코이가하마전 종료 9초 전 킥오프 연출 정비, 쿠마부쿠로 리코의 경기 후 특집 잡지 「월간 아메풋」(팀별 맞춤 라이벌 감독 코멘트), 다이나스티 상대 구단 훈련 열람 전용화 및 정발 표기 전수 검수 완료"]},{version:"v0.3.32",date:"2026. 12. 01.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Mobile/PC Web",sizeText:"EXE 173 MB / DMG 174 MB / APK 62 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.32/Eyeshield21-TacticalManager-0.3.32-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.32-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.32/Eyeshield21-TacticalManager-Setup-0.3.32-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.32-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.32/Eyeshield21-TacticalManager-Portable-0.3.32-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.32-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.32/Eyeshield21-TacticalManager-0.3.32-android.apk",filename:"Eyeshield21-TacticalManager-0.3.32-android.apk"}],highlights:["통합 세이브·로드 매니저 전면 도입: 자동저장 외에 시합·합숙·영입 직전 분기점을 남길 수 있는 수동 슬롯 3개(SLOT 1~3 + 메모 라벨) 지원","웹 ↔ PC 앱 ↔ 모바일 세이브 완벽 연동: .es21save.json 파일 백업 및 ES21:... 텍스트 복붙 코드로 브라우저 캐시 초기화 대비 및 기기 간 세이브 이동 완비","시합 도중 다운 단위 자동 체크포인트 & 경기 이어하기: 경기 중 종료하거나 [시합 임시저장 후 메인으로]를 눌러도 몰수패 없이 그 쿼터·다운·야드·박스스코어에서 즉시 이어서 플레이"]},{version:"v0.3.31",date:"2026. 12. 01.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Mobile/PC Web",sizeText:"EXE 173 MB / DMG 174 MB / APK 62 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.31/Eyeshield21-TacticalManager-0.3.31-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.31-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.31/Eyeshield21-TacticalManager-Setup-0.3.31-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.31-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.31/Eyeshield21-TacticalManager-Portable-0.3.31-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.31-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.31/Eyeshield21-TacticalManager-0.3.31-android.apk",filename:"Eyeshield21-TacticalManager-0.3.31-android.apk"}],highlights:["피파(FC온라인)식 2단 조작 체계 개편: 가벼운 기본키(방향키+E 질주 · S 짧은패스/스냅 · W 전진로빙패스 · D 러시돌파/킥/강태클 · Q 전환 · A 원버튼 필살기)와 심화 스킬셋(Shift+방향키/패드 우스틱 4방향 개인기: 360° 스핀·허들점프·스탑컷·펌프페이크, A+방향키 비기 4슬롯)을 명확히 분리","3버튼 초간단 작전판 & 슬림 프리스냅·하단 HUD: 매 다운 [1] 런 · [2] 패스 · [3] 변칙/트릭 3버튼 빠른 선택(상세 작전판 펼치기 지원)을 기본 적용하고, 프리스냅 부가 버튼 6개와 하단 4슬롯 버튼을 접이식으로 정돈하여 시야와 접근성 대폭 개선"]},{version:"v0.3.30",date:"2026. 12. 01.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Mobile/PC Web",sizeText:"EXE 173 MB / DMG 174 MB / APK 62 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.30/Eyeshield21-TacticalManager-0.3.30-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.30-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.30/Eyeshield21-TacticalManager-Setup-0.3.30-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.30-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.30/Eyeshield21-TacticalManager-Portable-0.3.30-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.30-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.30/Eyeshield21-TacticalManager-0.3.30-android.apk",filename:"Eyeshield21-TacticalManager-0.3.30-android.apk"}],highlights:["1장(코이가하마전) 2단계 원작 정통 튜토리얼 개편: 데이몬 하천부지 운동장 기초 실습(전력 질주·광속의 세계 → 스핀/다이브 회피 → 패스 1동작씩 단계별 체득) 직후, 봄 도쿄대회 1회전 종료 9초 전(0:3 열세) 도쿄 구장 결승 킥오프 리턴으로 자동 연결되어 6:3 역전극을 완성","전 15챕터 만화 대사·효과음·컷 연출 전면 개편: 메타 설명 태그([IF ...], (속마음), (원작 기준))와 어색한 형용사형 효과음을 전수 제거하고, 와이드 사쿠가 스플래시 컷·속마음 점선 말풍선·물리 의성어·슬림 1줄 인게임 코칭 바로 개편"]},{version:"v0.3.29",date:"2026. 11. 30.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Mobile/PC Web",sizeText:"EXE 173 MB / DMG 174 MB / APK 62 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.29/Eyeshield21-TacticalManager-0.3.29-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.29-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.29/Eyeshield21-TacticalManager-Setup-0.3.29-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.29-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.29/Eyeshield21-TacticalManager-Portable-0.3.29-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.29-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.29/Eyeshield21-TacticalManager-0.3.29-android.apk",filename:"Eyeshield21-TacticalManager-0.3.29-android.apk"}],highlights:["원작 7대 결전 스타디움 도트 시스템: 데이몬 하천부지 교정·도쿄 시민 육상 경기장·오죠 백색 성채·텍사스 로데오 황야·관동대회 메인 스타디움·도쿄 돔 크리스마스 볼·뉴욕 유스 월드컵 구장 7종 도트 아트 및 전용 전광판·카메라 플래시·돔 트러스 차별화 연출 구현","자동 무대 배정 & 직접 선택 지원: 스토리 15챕터·클러치 12종·2,000km 데스마치·연습실·42팀 매치업별 원작 무대 자동 배정 및 빠른 경기·챌린지·설정 드로어 내 7종 구장 수동 선택기 추가"]},{version:"v0.3.28",date:"2026. 11. 30.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Mobile/PC Web",sizeText:"EXE 172 MB / DMG 173 MB / APK 62 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.28/Eyeshield21-TacticalManager-0.3.28-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.28-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.28/Eyeshield21-TacticalManager-Setup-0.3.28-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.28-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.28/Eyeshield21-TacticalManager-Portable-0.3.28-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.28-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.28/Eyeshield21-TacticalManager-0.3.28-android.apk",filename:"Eyeshield21-TacticalManager-0.3.28-android.apk"}],highlights:["모바일 웹 세로·가로 레이아웃 전면 개편: 세로 모드 전용 핸드헬드 게임패드 덱(조이스틱·버튼 하단 짤림 0%) 및 가로 회전 시 경기장 면적 23배 확장 + 좌우 필러박스 여백 컨트롤러 배치로 시야 가림 완전 해소","다이나믹 플로팅 조이스틱 & 전 페이즈 터치 완비: 좌측 엄지 패드 어디를 터치해도 즉시 중심이 잡히는 플로팅 스틱, QB 패스 슬롯(1~4) 전용 행 분리, 수비 히트스틱·볼호크·필드골/펀트·컷인 탭 스킵·전체화면 전환 버튼 추가"]},{version:"v0.3.27",date:"2026. 11. 29.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 174 MB / DMG 174 MB / APK 61 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.27/Eyeshield21-TacticalManager-0.3.27-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.27-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.27/Eyeshield21-TacticalManager-Setup-0.3.27-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.27-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.27/Eyeshield21-TacticalManager-Portable-0.3.27-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.27-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.27/Eyeshield21-TacticalManager-0.3.27-android.apk",filename:"Eyeshield21-TacticalManager-0.3.27-android.apk"}],highlights:["수비 손맛 3종 전면 추가: 러너 강타 시 펌블을 유발하고 헛방 시 휘청이는 히트 스틱(Hit Stick), 공중볼 타이밍 점프 인터셉트 볼 호크(Ball Hawk), 스냅 전 블리츠 위장·후방 2-딥 쉘 및 핀치/스프레드 라인 시프트 도입","상대 감독 AI 작전 패턴 학습 & 수비 허점 강타: 최근 작전 히스토리를 기억해 동일 패턴 반복 시 카운터 포메이션과 진로 선점으로 응수하며, 패턴 유인 후 플레이액션·반대 성향 공격 시 수비 프리즈 보너스 발동","빅플레이 3초 슬로우·줌인 즉석 리플레이 & 드림 매치 관전(CPU vs CPU) · 로컬 2P 대전: 터치다운·결정적 인터셉트·히트 스틱 펌블 직후 0.58x 슬로우 줌인 리플레이(즉시 스킵 가능) 및 42개 팀 AI 관전 모드 · 키보드+패드 비공개 작전 2인 대전 추가"]},{version:"v0.3.26",date:"2026. 11. 29.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 174 MB / DMG 174 MB / APK 61 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.26/Eyeshield21-TacticalManager-0.3.26-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.26-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.26/Eyeshield21-TacticalManager-Setup-0.3.26-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.26-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.26/Eyeshield21-TacticalManager-Portable-0.3.26-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.26-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.26/Eyeshield21-TacticalManager-0.3.26-android.apk",filename:"Eyeshield21-TacticalManager-0.3.26-android.apk"}],highlights:["원작 애니메이션 사운드트랙 25곡(무보컬 BGM 16곡 + OP/ED 9곡) 오프라인 완전 내장: 유튜브 연결 없이 WebAudio로 0초 지연·무광고·컷인 더킹·0.45초 크로스페이드 재생 완비","무보컬 원작 BGM 16곡 팀·상황별 자동 전환: 플레이·스토리 중에는 가사 없는 순수 연주곡 BGM(Deimon I·II, Code Name Eyeshield 21, Oujo I·II, Seibu Wild Gunmans, Agon, Shin Seijuro, Death March, Musashi, Company, Formation 1, Trick 등)이 자동 전환되며, 승리 화면(Run to Win!) 및 OP/ED 보컬 9곡은 주크박스에서 즉시 선택 가능"]},{version:"v0.3.25",date:"2026. 11. 28.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 135 MB / DMG 135 MB / APK 22 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.25/Eyeshield21-TacticalManager-0.3.25-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.25-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.25/Eyeshield21-TacticalManager-Setup-0.3.25-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.25-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.25/Eyeshield21-TacticalManager-Portable-0.3.25-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.25-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.25/Eyeshield21-TacticalManager-0.3.25-android.apk",filename:"Eyeshield21-TacticalManager-0.3.25-android.apk"}],highlights:["무광고 YouTube BGM 전용 임베드 엔진 개편: 애니메이션 OST 12선 전곡을 무광고 임베드 허용 음원(youtube-nocookie)으로 교체하여 데스크톱·웹 모두 경기 진입 즉시 광고 없이 원곡만 재생","수익화 커스텀 YouTube 링크 광고 구간 완벽 음소거 & 브리지: 임베드 제한 커스텀 곡이 일반 페이지로 폴백될 때도 광고 구간(ad-showing)을 즉시 감지해 하드웨어 음소거·루프 방지를 적용하고, 본곡이 시작될 때까지 내장 스포츠 록 BGM으로 자연스럽게 연결"]},{version:"v0.3.24",date:"2026. 11. 28.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 135 MB / DMG 135 MB / APK 22 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.24/Eyeshield21-TacticalManager-0.3.24-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.24-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.24/Eyeshield21-TacticalManager-Setup-0.3.24-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.24-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.24/Eyeshield21-TacticalManager-Portable-0.3.24-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.24-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.24/Eyeshield21-TacticalManager-0.3.24-android.apk",filename:"Eyeshield21-TacticalManager-0.3.24-android.apk"}],highlights:["정밀 감사 62건 전면 수정 — 실전 풋볼 경계·클럭·오버타임 룰 완비: 엔드라인 루스볼 교차(세이프티·터치백) 및 코너 터치다운 vs 아웃 선행 시점 판정, 스크리미지 전진 패스 선 검사, 25초 플레이 클럭(Delay of Game), 상대 4th 다운 FG 블리츠 블록, 연장전 대칭 반격 드라이브 반영","무감속 조작 반응성 · 세이브 무결성 · 고증 연출 & 오디오 복원력 강화: 스냅 직전 감독 모드 전환 즉시 자동 스냅, 방향키→A 역순 주크, Q 전환 무감속 주행, 멀티터치 취소 보호, 손상된 커리어·데스마치·다이너스티 데이터 자동 복구, 871명 전술 이해도 분포 정교화 및 네트워크 장애 시 내장 BGM 자동 폴백 적용"]},{version:"v0.3.23",date:"2026. 11. 27.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 135 MB / DMG 135 MB / APK 22 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.23/Eyeshield21-TacticalManager-0.3.23-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.23-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.23/Eyeshield21-TacticalManager-Setup-0.3.23-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.23-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.23/Eyeshield21-TacticalManager-Portable-0.3.23-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.23-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.23/Eyeshield21-TacticalManager-0.3.23-android.apk",filename:"Eyeshield21-TacticalManager-0.3.23-android.apk"}],highlights:["애니메이션 OST 12선 상황별 완전 자동 BGM 전환: 별도 조작 없이 게임 실행 순간부터 타이틀(Deimon Devil Bats) · 스토리 1~4부(Be Free!/Innocence/flower/Goal) · 일반 경기(Breakthrough) · 라이벌전(BLAZE LINE) · 후반전(Code Name Eyeshield 21) · 데스마치(Dang Dang) · 결승(불꽃의 러닝백) · 승리(Run to Win!)로 자동 전환","커스텀 YouTube BGM 목록 영구 저장 & 자동 순환: 원하는 유튜브 주소를 등록해 두면 다음 실행부터도 알아서 배경음악으로 자동 재생되며, 여러 곡 등록 시 곡 종료·새 경기 진입마다 다음 곡으로 자동 순환(화면을 가리는 팝업 창 제거)"]},{version:"v0.3.22",date:"2026. 11. 27.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 134 MB / DMG 134 MB / APK 22 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.22/Eyeshield21-TacticalManager-0.3.22-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.22-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.22/Eyeshield21-TacticalManager-Setup-0.3.22-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.22-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.22/Eyeshield21-TacticalManager-Portable-0.3.22-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.22-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.22/Eyeshield21-TacticalManager-0.3.22-android.apk",filename:"Eyeshield21-TacticalManager-0.3.22-android.apk"}],highlights:["YouTube 링크 & 애니메이션 OST 인게임 즉시 재생 개편: 설치형 데스크톱 앱(macOS/Windows)에서도 외부 브라우저 없이 인게임 백그라운드 오디오로 곧바로 재생되며, 주소 붙여넣기(Paste)·엔터(Enter) 즉시 재생 및 전체/BGM 볼륨 슬라이더 실시간 제어 지원","아이실드 21 애니메이션 OST 프리셋 12선 전곡 재정비: Breakthrough, Innocence, Dang Dang, BLAZE LINE, 불꽃의 러닝백, Be Free!, Blaze Away, Goal, Run to Win!, flower 등 12곡 모두 즉시 재생·임베드 허용 음원으로 교체"]},{version:"v0.3.21",date:"2026. 11. 27.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 134 MB / DMG 134 MB / APK 22 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.21/Eyeshield21-TacticalManager-0.3.21-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.21-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.21/Eyeshield21-TacticalManager-Setup-0.3.21-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.21-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.21/Eyeshield21-TacticalManager-Portable-0.3.21-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.21-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.21/Eyeshield21-TacticalManager-0.3.21-android.apk",filename:"Eyeshield21-TacticalManager-0.3.21-android.apk"}],highlights:["캐릭터별 전술 이해도(Football IQ) 6성향 필드 AI 도입: 천재 지략가·야생 본능형·노련한 실전파·실전 성장형·단세포 직진형·풋볼 초짜 성향에 따라 트릭/펌프페이크 간파·헛걸음, 예측 추격 각도, 빈 공간 옵션 루트, 기습 블리츠 픽업이 실시간 차등 작동","스토리 진행 & 전술 미팅 훈련 성장 연동: 봄 대회 초짜(세나·몬타·삼돌이 등)가 데스마치·관동대회를 거치며 이해도가 성장하고, 트레이닝 탭의 전술 미팅 버튼으로 허당·초짜 선수의 게임 이해도를 직접 육성 가능"]},{version:"v0.3.20",date:"2026. 11. 27.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 134 MB / DMG 134 MB / APK 22 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.20/Eyeshield21-TacticalManager-0.3.20-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.20-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.20/Eyeshield21-TacticalManager-Setup-0.3.20-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.20-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.20/Eyeshield21-TacticalManager-Portable-0.3.20-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.20-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.20/Eyeshield21-TacticalManager-0.3.20-android.apk",filename:"Eyeshield21-TacticalManager-0.3.20-android.apk"}],highlights:["112종 전 필살기 컷인 대사 전면 개편: 설명충·번역투·판타지 복붙 어조를 제거하고 대원씨아이 정발 단행본 명대사·캐릭터 고유 말투·실전 미식축구 호흡으로 112종 전 컷인 대사 리마스터","사쿠가 컷인 UI 정밀화: 컷인 배너 좌상단 중복 라벨을 소속 팀명(예: 데이몬 데빌 배츠 · 아이실드 21)으로 교정하고 필드를 가리던 하단 중복 대사창을 제거해 배너 가독성과 몰입감 극대화"]},{version:"v0.3.19",date:"2026. 11. 27.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 134 MB / DMG 134 MB / APK 22 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.19/Eyeshield21-TacticalManager-0.3.19-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.19-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.19/Eyeshield21-TacticalManager-Setup-0.3.19-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.19-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.19/Eyeshield21-TacticalManager-Portable-0.3.19-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.19-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.19/Eyeshield21-TacticalManager-0.3.19-android.apk",filename:"Eyeshield21-TacticalManager-0.3.19-android.apk"}],highlights:["고속 스포츠 록 신규 BGM 3종(176 BPM 광속 질주 · 128 BPM 스토리 연대기 · 164 BPM 데스마치 서바이벌, 총 9곡) 추가 및 오디오 설정 내 9곡 즉시 선곡 쥬크박스 · YouTube 애니메이션 명곡 12선 프리셋 연동 지원","필드 스킬 & 컷인 사쿠가 이펙트 대폭 강화: 속도 비례 4~5중 잔상 실루엣·초음속 V-웨이크·스피드 번개·데빌 레이저 이중 나선 탄도·화면 외곽 만화 집중선·카메라 줌 펀치 및 필살기 속성별 전용 서브베이스/레이저/초가속 효과음 레이어링 적용"]},{version:"v0.3.18",date:"2026. 11. 27.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 131 MB / DMG 131 MB / APK 19 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.18/Eyeshield21-TacticalManager-0.3.18-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.18-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.18/Eyeshield21-TacticalManager-Setup-0.3.18-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.18-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.18/Eyeshield21-TacticalManager-Portable-0.3.18-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.18-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.18/Eyeshield21-TacticalManager-0.3.18-android.apk",filename:"Eyeshield21-TacticalManager-0.3.18-android.apk"}],highlights:["스토리 모드 15챕터 한국어 대본 전면 개편: 원작 미독자도 각 경기의 목적·동료 합류 동기·라이벌 관계·다음 대진을 이해할 수 있도록 오프닝·경기 중 컷인·엔딩 전 컷 재집필(유우히·도쿠바리 연승 브리지, 유스 월드컵 팬서 재대결, 37권 대학·실업 3팀 에필로그 수록)","원작 타임라인 전·후반 교체 및 정발 1~37권 고증 패치: 반도전 정체 공개 전 필드 정체 보안(sena_eyeshield), 조쿠토전 불량 삼돌이 임시 출전, NASA전 #20 팬서·세이부전 #11 무사시·신류지전 #16 유키미츠 후반(Q3) 교체 투입, 정발 필살기 표기(극한의 임펄스·크리스 크로스·데빌 배트 다이빙·살인벌 등) 및 원작 결과 진행 옵션 지원"]},{version:"v0.3.17",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 131 MB / DMG 131 MB / APK 19 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.17/Eyeshield21-TacticalManager-0.3.17-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.17-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.17/Eyeshield21-TacticalManager-Setup-0.3.17-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.17-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.17/Eyeshield21-TacticalManager-Portable-0.3.17-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.17-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.17/Eyeshield21-TacticalManager-0.3.17-android.apk",filename:"Eyeshield21-TacticalManager-0.3.17-android.apk"}],highlights:["전 모드 미식축구 정규 룰·물리·AI 정밀 점검 패치: 2점 트라이 중 반칙 시 몰수 대신 야드 증감 후 재시도, 트라이 중 자진 엔드존 태클 0점 종료, 인터셉트 후 펌블 아웃 소유권 유지, 리턴 중 엔드존 탈출 후 후퇴 세이프티 판정, AI 쿼터백 스크리미지선 통과 후 전진패스 차단 및 서든데스 다중 연장전 루프 완성","스토리·모바일 조작·세이브 무결성 보완: Ch.01 4th Down 킥 차단(터치다운 승부 고정), 타키·불량 삼돌이·가오우 챕터별 공용 비기/화자 컷인 정합성 강화, 모바일 터치 공격 시 OL전환 버튼 지원, 유스 월드컵 및 데스마치 세이브 카운팅 보정"]},{version:"v0.3.16",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 131 MB / DMG 131 MB / APK 19 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.16/Eyeshield21-TacticalManager-0.3.16-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.16-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.16/Eyeshield21-TacticalManager-Setup-0.3.16-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.16-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.16/Eyeshield21-TacticalManager-Portable-0.3.16-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.16-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.16/Eyeshield21-TacticalManager-0.3.16-android.apk",filename:"Eyeshield21-TacticalManager-0.3.16-android.apk"}],highlights:["코이가하마 1회전 『0:3 열세 · 최후의 1세트』 원작 고증 튜토리얼 개편 & 대형 히루마 상세 가이드 보드 추가: 길게 4쿼터를 끌지 않고 원작 1권처럼 하츠죠에게 필드골을 허용한 종료 직전 마지막 공격 1세트(Q4 0:45 · 자진 38YD · 게이지 65%)에서 시작해 6:3 역전 터치다운 성공 시 즉시 클리어되며, 68x68 정사각 히루마 도트 초상화와 3칸 대형 설명 카드로 미식축구 규칙(4번 안에 10YD 갱신)과 조작법을 친절하게 안내"]},{version:"v0.3.15",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 131 MB / DMG 131 MB / APK 19 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.15/Eyeshield21-TacticalManager-0.3.15-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.15-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.15/Eyeshield21-TacticalManager-Setup-0.3.15-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.15-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.15/Eyeshield21-TacticalManager-Portable-0.3.15-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.15-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.15/Eyeshield21-TacticalManager-0.3.15-android.apk",filename:"Eyeshield21-TacticalManager-0.3.15-android.apk"}],highlights:["『광속의 세계 (4초 2)』 원작 명대사 & 시공간 감속·빛의 길 연출 강화 + 데빌 배트 다이브 해금 시점 칼고증 보정: Ch.01~03(코이가하마·봄 오죠·조쿠토)은 『광속의 세계』 단독 보유 후 Ch.04 태양 스핑크스전부터 『데빌 배트 다이브』, Ch.06 아미노전부터 『데빌 배트 고스트』를 해금하며, 발동 시 챕터별 원작 정발 명대사(1권 히루마 “필드를 제압해라!”, 3권 세나 “도망친다고? 아니야! 이기는 거야!!” & 신 “4초 4가 음속의 세계라면 4초 2는 광속의 세계”, 초반 세나 “거짓말이 진짜가 되도록!”)와 시계 정지 링·빛의 길 VFX 및 주변 수비 체감 감속 효과를 적용"]},{version:"v0.3.14",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 131 MB / DMG 131 MB / APK 19 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.14/Eyeshield21-TacticalManager-0.3.14-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.14-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.14/Eyeshield21-TacticalManager-Setup-0.3.14-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.14-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.14/Eyeshield21-TacticalManager-Portable-0.3.14-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.14-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.14/Eyeshield21-TacticalManager-0.3.14-android.apk",filename:"Eyeshield21-TacticalManager-0.3.14-android.apk"}],highlights:["스토리 모드 전 15챕터 원작 타임라인 필살기 순차 해금 & 초기 비기 『광속의 세계 (4초 2)』 추가(총 112종): 봄 도쿄 1회전 코이가하마전에서는 아직 배우지 않은 데빌 배트 고스트·데빌 4 디멘션 대신 원작 1권의 『광속의 세계 (4초 2)』만 발동하며, 봄 오죠전(다이브 해금 · 신은 스피어 태클만 사용) → 추계 아미노전(2,000km 데스마치 직후 데빌 배트 고스트 해금) → 쿄신전(허리케인) → 세이부전(데빌 드래곤 플라이) → 신류지전(유키미츠 옵션 루트) → 관동 오죠전(스턴건·백 파이어·트라이던트 태클) → 크리스마스 볼(데빌 4 디멘션) 순으로 엄격히 개방"]},{version:"v0.3.13",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 131 MB / DMG 131 MB / APK 19 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.13/Eyeshield21-TacticalManager-0.3.13-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.13-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.13/Eyeshield21-TacticalManager-Setup-0.3.13-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.13-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.13/Eyeshield21-TacticalManager-Portable-0.3.13-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.13-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.13/Eyeshield21-TacticalManager-0.3.13-android.apk",filename:"Eyeshield21-TacticalManager-0.3.13-android.apk"}],highlights:["스토리 모드 『네모칸(정사각) 도트 리터칭 일러스트 + 좌우 교차 대사창』 개편 & 사카키 도부로쿠 원작 고증 수정: 가로형 스킬 배너 대신 49종 전 등장인물 원작 일러스트를 112x112 정사각형 DS 도트 초상화로 리터칭해 아군(좌)·라이벌(우) 대사창과 나란히 배치하고, 트레이너 사카키 도부로쿠(酒奇 溝六)와 아네자키 마모리의 원작 공식 외형·명칭·미국 해변 데스마치 합류 시점을 정확히 반영"]},{version:"v0.3.12",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.12/Eyeshield21-TacticalManager-0.3.12-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.12-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.12/Eyeshield21-TacticalManager-Setup-0.3.12-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.12-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.12/Eyeshield21-TacticalManager-Portable-0.3.12-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.12-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.12/Eyeshield21-TacticalManager-0.3.12-android.apk",filename:"Eyeshield21-TacticalManager-0.3.12-android.apk"}],highlights:["스토리 모드 『만화 컷 넘김 스토리북』 전면 개편: 원작 미숙지 입문자도 단번에 몰입할 수 있도록 창단 프롤로그·동료 영입 막간(몬타 야구부 탈락·도쿄타워 얼음 테스트·미국 2,000km 데스마치·무사시 1년 전 진실·반도전 정체 고백 등)과 아네자키 마모리·사케모토 도부로쿠·타키 스즈나 등 주역 일러스트 컷인, 말풍선·효과음·내레이션 박스·클릭/스와이프 컷 넘김 UI 및 경기 도중 실시간 드라마 컷인을 전면 추가"]},{version:"v0.3.11",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.11/Eyeshield21-TacticalManager-0.3.11-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.11-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.11/Eyeshield21-TacticalManager-Setup-0.3.11-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.11-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.11/Eyeshield21-TacticalManager-Portable-0.3.11-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.11-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.11/Eyeshield21-TacticalManager-0.3.11-android.apk",filename:"Eyeshield21-TacticalManager-0.3.11-android.apk"}],highlights:["스토리 15챕터 전 구간 히루마 실시간 전술·포지션 코칭 추가(“YA-HA—!! 이번엔 『○○』로 간다!!”): #80 몬타(WR1 콜 포 패스·더블 패스), 불량 삼돌이·코무스비(OL/DL [E+Q] 라인전·불량살법), #37 타키(TE 심 루트·크라이스트 크로스), 세이부전(데빌 드래곤 플라이 2-QB), #11 무사시(60야드 매그넘 필드골·LB), #16 유키미츠(WR2 옵션 루트), 크리스마스 볼(데빌 4 디멘션)까지 동료 합류 및 전술 해금 시점마다 히루마가 스토리 허브·시합 전 브리핑·인게임 상단 HUD에서 단계별로 포지션 조작법과 전술을 직접 코칭"]},{version:"v0.3.10",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.10/Eyeshield21-TacticalManager-0.3.10-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.10-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.10/Eyeshield21-TacticalManager-Setup-0.3.10-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.10-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.10/Eyeshield21-TacticalManager-Portable-0.3.10-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.10-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.10/Eyeshield21-TacticalManager-0.3.10-android.apk",filename:"Eyeshield21-TacticalManager-0.3.10-android.apk"}],highlights:['코이가하마전 3인방(히루마·쿠리타·세나) 고증 튜토리얼 & 동적 로스터 전술 설명 적용: 창단 첫 경기 튜토리얼 대사를 정규 3인+운동부 용병 체제에 맞춰 전면 재작성("빌어먹을 리시버만 있었더라면..." 등)하고, 미영입 동료(몬타·불량 삼돌이·유키미츠·타키·무사시) 전용 작전·포메이션 비기·작전 설명·벤치 코멘트가 실제 합류 챕터에 맞춰 동적으로 해금·표기되도록 개편']},{version:"v0.3.9",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.9/Eyeshield21-TacticalManager-0.3.9-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.9-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.9/Eyeshield21-TacticalManager-Setup-0.3.9-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.9-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.9/Eyeshield21-TacticalManager-Portable-0.3.9-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.9-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.9/Eyeshield21-TacticalManager-0.3.9-android.apk",filename:"Eyeshield21-TacticalManager-0.3.9-android.apk"}],highlights:["공식 홈페이지 조작 가이드 신설 & 인게임 전체 UI·튜토리얼 전면 통일: 포털 홈페이지 내 비주얼 5키 키캡 가이드 섹션 추가, 히루마 6단계 실전 튜토리얼·연습 드릴 6종·일시정지 메뉴·프리스냅 캐릭터변경 버튼·리시버 주행/패스요청(S)·모바일 조이스틱 방향+필살기 비기 발동까지 초직관 5키 기준으로 100% 일원화"]},{version:"v0.3.8",date:"2026. 11. 26.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.8/Eyeshield21-TacticalManager-0.3.8-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.8-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.8/Eyeshield21-TacticalManager-Setup-0.3.8-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.8-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.8/Eyeshield21-TacticalManager-Portable-0.3.8-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.8-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.8/Eyeshield21-TacticalManager-0.3.8-android.apk",filename:"Eyeshield21-TacticalManager-0.3.8-android.apk"}],highlights:["A+방향키 멀티 필살기 & E(달리기) 조합키 개편: 암기 조합을 전면 폐기하고 [Q] 1버튼 즉시 캐릭터/타겟 변경(스냅 전 QB→세나→몬타→쿠리타 순환 및 리시버 콜포패스 포함), [A] 추천 필살기 + [A+←↑→↓] 비기 1~4번 방향키 발동, [E] 달리기 홀드 중 [E+S/D/Q/A]로 로빙·볼보호·전력태클·라인맨전환·오더블이 자연스럽게 변형 발동되는 초직관 5키 조작계 적용"]},{version:"v0.3.7",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.7/Eyeshield21-TacticalManager-0.3.7-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.7-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.7/Eyeshield21-TacticalManager-Setup-0.3.7-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.7-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.7/Eyeshield21-TacticalManager-Portable-0.3.7-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.7-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.7/Eyeshield21-TacticalManager-0.3.7-android.apk",filename:"Eyeshield21-TacticalManager-0.3.7-android.apk"}],highlights:["공수 통합 전환키 [Q] 및 기본키 대칭 통일: 실제 FC 온라인 표준에 맞춰 이동(↑↓←→) · 전력질주(E) · 통합 전환(Q 단독 탭: 공격 타겟/캐리어 전환 ↔ 수비 커서 전환) · 라인맨 전환(Q+E: 공격 OL ↔ 수비 DL) · 피지컬 액션(D: 다이브/격파 ↔ 태클/점프인터셉트) · 필살기/반전(A)을 공수 100% 동일한 손맛으로 통일"]},{version:"v0.3.6",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.6/Eyeshield21-TacticalManager-0.3.6-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.6-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.6/Eyeshield21-TacticalManager-Setup-0.3.6-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.6-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.6/Eyeshield21-TacticalManager-Portable-0.3.6-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.6-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.6/Eyeshield21-TacticalManager-0.3.6-android.apk",filename:"Eyeshield21-TacticalManager-0.3.6-android.apk"}],highlights:["공격(⚡ OFFENSE) vs 수비(🛡 DEFENSE) 상황별 키 안내 전면 분리: 하단 실시간 키캡 바(작전선택 · 프리스냅 · QB패스 · 러너돌파 · 공중볼포구 · OL블로킹 vs 수비포메이션 · 수비프리스냅 · 태클/커버 · 공중볼경합 · DL패스러시), 우측 조작 가이드 서랍(현재 공격/수비 하이라이트), 모바일/터치 버튼 라벨까지 공격·수비 완전 분리"]},{version:"v0.3.5",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.5/Eyeshield21-TacticalManager-0.3.5-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.5-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.5/Eyeshield21-TacticalManager-Setup-0.3.5-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.5-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.5/Eyeshield21-TacticalManager-Portable-0.3.5-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.5-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.5/Eyeshield21-TacticalManager-0.3.5-android.apk",filename:"Eyeshield21-TacticalManager-0.3.5-android.apk"}],highlights:["전 포지션 체력 비례 능력치 하락(OL/DL 블로킹·앵커·클래시, QB 패스 정확도·구속·와인드업, WR/DB 캐치·공중 점프 타점, LB/DB 태클 파워·리치, RB 트럭킹·볼 키핑, K 필드골) 일괄 적용 및 데이몬 정신력(Spirit 91~99) 승부처 저항 연동","11v11 포메이션 폭 & 수비 추격 레인 확장으로 뭉침 현상 해소: 520px 경기장 전체 폭을 활용하도록 OL 간격(48px+ A/B/C 갭)·외곽 WR/CB 간격·백필드 깊이를 넓히고, 수비 추격 스웜 분담(1인 정면 태클 + 컨테인/앨리/딥 엄브렐라 분산) 및 와이드 중계 카메라 뷰 적용"]},{version:"v0.3.4",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.4/Eyeshield21-TacticalManager-0.3.4-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.4-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.4/Eyeshield21-TacticalManager-Setup-0.3.4-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.4-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.4/Eyeshield21-TacticalManager-Portable-0.3.4-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.4-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.4/Eyeshield21-TacticalManager-0.3.4-android.apk",filename:"Eyeshield21-TacticalManager-0.3.4-android.apk"}],highlights:["실전 컷백 딜레이(각도 비례 브레이크) & 무감속 데빌 배트 고스트 고증: 고속 주행 중 65° 이상 급격히 방향을 꺾으면 풋플랜트 감속·컷백 딜레이가 걸리지만, [데빌 배트 고스트 / 제왕의 차지] 발동 중에는 감속 0% 광속 컷백으로 수비수의 발목을 꺾음","러너 체력 고증 곡선 & 연속 캐리 피로: 신(98)·야마토(96)의 철인 체력 대비 세나(84)·아곤(85)의 단거리 소모율 및 연속 볼 캐리 피로를 반영해 런·패스 배분 전술 강화","데이몬 데스마치 정신력(악마의 투혼 Spirit 91~99) 승부처 한계 돌파: 4쿼터·열세·4th Down·레드존 승부처에서 데이몬 전원이 체력 저하 페널티를 최대 78% 무시하고 발이 되살아나는 원작 투혼 보정 적용(반면 연습 안 하는 천재 아곤은 4Q 피로 증폭)"]},{version:"v0.3.3",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / DMG 131 MB / APK 18 MB",downloads:[{label:"macOS DMG",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.3/Eyeshield21-TacticalManager-0.3.3-arm64.dmg",filename:"Eyeshield21-TacticalManager-0.3.3-arm64.dmg",primary:!0},{label:"Win 설치형",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.3/Eyeshield21-TacticalManager-Setup-0.3.3-x64.exe",filename:"Eyeshield21-TacticalManager-Setup-0.3.3-x64.exe"},{label:"Win 포터블",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.3/Eyeshield21-TacticalManager-Portable-0.3.3-x64.exe",filename:"Eyeshield21-TacticalManager-Portable-0.3.3-x64.exe"},{label:"Android APK",href:"https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.3.3/Eyeshield21-TacticalManager-0.3.3-android.apk",filename:"Eyeshield21-TacticalManager-0.3.3-android.apk"}],highlights:["야마토 타케루 원작 고증 보정(기본 4.40초 → 제왕의 차지 발동 시 4.20초 광속 돌파): 평상시 직선 주력은 4.4초로 4.2초 세나·신보다 0.2초 느리지만, [제왕의 차지]가 발동되면 무감속 4.2초 광속 영역으로 가속해 세나·신을 추격·격돌하도록 정밀 구현","전체 최상위 주력 계단 완성: 팬서(4.1s) > 세나·신(4.2s) > 봄 신(4.37s) > 야마토(4.4s, 제왕의 차지 시 4.2s+) > 리쿠(4.5s) > 아곤(4.6s) > 카케이(4.7s) > 타카·와트(4.8s) > 잇큐(4.89s) > 몬타(5.0s)"]},{version:"v0.3.2",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["원작 러너별 0.1초 속도 서열 정밀 구현: 4.10초 팬서(세계 단독 최고속 1위) 언캡 해금 → 4.20초 세나(순간 컷백 가속 1위)·신(파워 겸비)·야마토(밸런스) → 4.50초 리쿠(로데오 스텝) → 4.60초 아곤(0.11초 초동 반응) 순으로 모든 러너의 최고속·가속 개성을 차등화",'만화 고증 "0.1초 차이로 뒤에선 못 잡는다" 추격 물리: 전방 수비수는 대각선 각도(Pursuit Angle)로 사이드라인을 강하게 차단하되, 이미 제쳐진 후방 추격자의 인위적 고무줄 보정을 제거해 4.1초 팬서가 4.2초 세나·신을 제치면 간발의 0.1초 차이로 터치다운하는 원작 구도 재현',"간발의 차 돌파 연출 팝업(⚡ 0.1초 차이 돌파!!) 추가 및 오픈필드 브레이크어웨이 최고속 해방"]},{version:"v0.3.1",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["인플레이 상시 백토스·횡패스(Lateral Pitch) 도입: 스크리미지 라인 돌파 후나 패스 포구 뒤에도 옆·뒤로 따라붙는 동료([S 토스] 배지)에게 언제든 공을 토스 가능 — 단, 비-QB 선수가 수비 압박 속 장거리 토스 시 불안정한 토스 및 악송구 루즈볼 펌블 위험 발생!","런 속도 곡선 & 수비 오픈필드 추격 밸런스 재조정: 4.2초 광속 에이스와 4.8~5.3초 수비수 간 비현실적 속도 격차 압축, 볼캐리어 질주 피로도 현실화 및 CPU 세컨더리(CB/SS/LB) 추격 스프린트·대각선 사이드라인 차단 각도 강화","동료 피치 서포트 AI 추가: 볼캐리어 돌파 시 오프볼 스킬 동료와 핸드오프 후 QB가 전방 스토크 블로킹 또는 측면 백토스 지원 대형으로 자동 추종"]},{version:"v0.3.0",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["3단계 히트스톱(Hit-stop) · 트라우마 카메라 셰이크 · 게임패드 듀얼 럼블 & 모바일 진동 도입: 강태클·색·펌블·인터셉트·격돌 승리 순간 45~85ms 정지 타격감과 만화 임팩트 링, 입력 버퍼링, 흔들림/진동 설정 추가","전수 코드 감사 P1 11건 · P2 28건 완결 수정: 2점 컨버전 실패 즉시 종료, 세이프티 프리킥·미스 FG 스팟·하프타임 타임아웃 리셋, 패드/터치 입력 디바이스 분리로 6키 패스 간섭 완전 제거, 패드 리매핑 시 키보드 6키 유지","패스 리스크 & 스탯 정밀화: 압박 롤아웃 딥볼·더블 커버리지 인터셉트 확률 및 유저 수비수 공중 경합 개방, 패스 캐치 후 전진 야드(YAC) 패서·리시버 동시 반영 및 리턴/턴오버 TD 분리 집계","필살기 맥락 가용성 HUD & 세이브 보호: 킥전용/패스전용/공중볼 필살기 맥락 표시·오발동 차단, 전 화면 키 안내 20곳 동적 통일, 쿠키 차단 브라우저 안전 실행 및 데스마치·다이너스티 중도이탈 패배 처리"]},{version:"v0.2.3",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["FC 온라인식 6키(↑↓←→ + Q·W·E·A·S·D) 기본 조작 도입: 숫자키 없이 방향키로 지향하는 원버튼 패스(S 짧은/총알 · W 로빙), D 태클/불러시/파워드라이브/다이브, E 질주, A 추천 필살기, Q+방향키 비기 슬롯 1~4번 & Q+S/W/D/E 심화 전술 조합 지원","대원씨아이 정발판 전수 고증 감수 반영 & 필살기 111종 확장: 정발 팀명(태양 스핑크스 등)·선수명·대사·반도전 스코어(24-23)·무사시 복귀 시점 교정 및 18개 팀 공식 마스코트 한글명·만화 컷 격돌 연출(영문 스크림 말풍선·테이코쿠 황금+화이트 리터칭) 적용","콘고 아곤 0.11초 신속의 임펄스 초반응 시스템 및 상대 저급 필살기 실시간 카피(모방 발동) AI·컷인 구현","HD-2D 인게임 시인성 전면 개편: 비조작 선수 디밍 대비 강화, 내 조작 선수 1P 골드 비콘·진행 화살표, 볼캐리어 BALL 배지, 패스 타겟 지향선 하이라이트 및 비공식 팬게임 권리 고지 스플래시 추가"]},{version:"v0.2.2",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["기본 조작 체계를 방향키(↑↓←→) 이동 + 알파벳(Z/X/C/V/Q 등) 스킬·전술 전용 키로 개편","환경 설정 → [조작 키 · 게임패드 설정]에서 프리셋(방향키 기본 · 방향키+ASDF · WASD) 및 키보드 개별 키 자유 리매핑(충돌 자동 스왑·자동 저장) 추가","Xbox/DualSense 게임패드 버튼·어깨버튼 조합(LB+A/B/X/Y)·L-스틱/십자키 이동 방식 및 감도(데드존) 커스터마이징 지원"]},{version:"v0.2.1",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["전 플랫폼 화면 비율·반응형 전면 개선: 모바일 세로 전용 하단 터치 컨트롤 덱, Android APK/모바일 가로(390~430px 높이) 2열 타이틀·풀스크린 매치 최적화","코인토스·작전선택·일시정지·경기종료 팝업 및 스코어보드/하단 스킬바 모바일 잘림·줄바꿈 오류 완전 해결","Windows/macOS 데스크톱 앱 화면 해상도 자동 맞춤(workAreaSize 기준) 및 홈페이지 최신 버전 단일 다운로드 정리"]},{version:"v0.2.0",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["스토리 캠페인 완전판 15챕터 확장(조쿠토·타이요·아미노·쿄신·반도·와세다 EX 추가) & 챕터별 ★3 마스터리(총 ★45)","클러치 명승부 시나리오 12종(S/A/B 랭크 평가) + 매일 시드가 바뀌는 일일 전술 챌린지 & 연속 출석 스트릭","엔드게임 로그라이크 [2,000km 데스마치 서바이벌]: 42팀 연전, 매 5스테이지 보스, 컨디션 이월 & 3택1 보급 특전 8종","106종 필살기 수집 도감(경기 발동 시 자동 등록) + 전체 업적 30종 + 감독 커리어 심화(1:1 비기 전수 멘토링·인박스 이벤트 15종 추가·영구결번 명예의 전당·유스 월드컵 올스타 초청전)"]},{version:"v0.1.5",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["Windows/macOS/Android/Web 전 빌드 내장 실시간 업데이트 확인(UpdateChecker): 타이틀 진입 시 자동 확인 + [업데이트 확인] 메뉴 1클릭 수동 확인","새 버전 출시 시 상단 알림 배너와 OS별 맞춤 설치 파일(DMG/EXE/APK) 직접 다운로드 연결 지원","macOS/Windows 앱 상단 메뉴바(도움말 → 업데이트 확인...) 네이티브 업데이트 체크 다이얼로그 추가"]},{version:"v0.1.4",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["리턴 플레이(킥오프·온사이드·펀트·인터셉트·펌블) 1st & 10 보장, 엔드존 인터셉트 터치백, Q1/Q3 0초 득점 후 킥오프 등 미식축구 룰 6건 정교화","커버 3·커버 4·존 블리츠 존 뎁스 보정, 포켓 패스러시 3.2초 점진 붕괴, 플리 플리커·크라이스트 크로스·플레이액션 AI 동작 개선","감독 모드(COACH_SIM) 키보드 Z/X/C/V·Q 필살기 활성화 및 킥오프 버튼 2-탭/홀드 차징 조작감 개선"]},{version:"v0.1.3",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["원작 아이실드 21·NFL 실전 공격·트릭 전술 9종(플리 플리커·훅 앤 래더·데빌 드래곤플라이·크라이스트 크로스·헤일 데빌 메리 등)과 수비 전술 6종(커버 3·커버 4·존 블리츠·오죠 더블 A·에이스 스파이·범프 앤 런) 추가","프리-스냅 제트 모션(M 키 / 화면 버튼)으로 스냅 전 수비 맨투맨·존 판독 지원","작전판 카테고리 필터 탭(전체/런/패스/트릭·특수, 수비 탭) UI 개편"]},{version:"v0.1.2",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"이전 업데이트",downloads:[],highlights:["실제 4.2초 대시 감각에 맞춰 기본 이동·패스 전개 속도를 전반적으로 하향 및 밸런스 재조정 (0.78x)","필살기 카테고리별 고유 동작·VFX 분리 (데빌 4 디멘션 백스텝 후 전방 컷백, 패스·에어리얼·라인맨·차지·블리츠 구분)","아군·상대 AI 모두 상황 판단에 따라 컨텍스트 필살기를 능동 발동하고 웹 포털 내 즉시 플레이(./play/) 지원"]},{version:"v0.1.1",date:"2026. 11. 25.",isLatest:!1,platform:"Win .exe · macOS .dmg · Android .apk · Web",sizeText:"EXE 130 MB / APK 18 MB",downloads:[],highlights:["대원씨아이 정발판 기준 필살기 명칭 교정 (데빌 4 디멘션, 제왕의 차지, 무중력 런, 스파이더 포이즌)","KBO 다이아고딕 Bold & Paperlogy Bold 오프라인 폰트 내장 및 이탤릭 컷인 타이틀 업그레이드","Windows x64(Setup/Portable .exe) 및 Android 가로 모드 터치(.apk) 멀티 플랫폼 패키징 추가"]},{version:"v0.1.0",date:"2026. 11. 24.",isLatest:!1,platform:"macOS ARM64 DMG",sizeText:"130 MB",downloads:[],highlights:["Electron 45 + 커스텀 es21:// 프로토콜 기반 첫 macOS 설치용 DMG 패키지 출시","세나 #21 도트 리터칭 앱 아이콘, 오리지널 BGM·효과음, 원작 스토리 9챕터 수록"]}],we=[{question:'캐릭터별 "전술 이해도(Football IQ)"와 감독 지휘(AI) 모드는 어떻게 작동하나요?',answer:"모든 선수에게 천재 지략가·야생 본능형·노련한 실전파·실전 성장형·단세포 직진형·풋볼 초짜 6성향 전술 이해도가 부여되어, 경기 중 트릭/펌프페이크 간파·헛걸음, 예측 추격 각도, 빈 공간 옵션 루트, 기습 블리츠 차단이 캐릭터답게 달라집니다. 스토리 진행이나 [스쿼드 · 트레이닝 → 전술 미팅] 훈련으로 이해도를 직접 육성할 수 있으며, 경기 상단 [감독 지휘 (AI)] 토글을 켜면 전 포지션을 AI에게 맡기고 플레이콜에만 집중할 수도 있습니다."},{question:"배경음악(BGM) 변경이나 애니메이션 OST · 유튜브 음악 재생은 어떻게 하나요?",answer:"별도 설정 없이도 게임 실행 순간부터 타이틀·스토리 챕터·일반전(Breakthrough)·라이벌전(BLAZE LINE)·데스마치(Dang Dang)·결승전(불꽃의 러닝백)·승리(Run to Win!) 등 경기 상황에 맞춰 애니메이션 OST 12선이 알아서 자동 재생·전환됩니다. [환경 설정 → 오디오]에 원하는 유튜브 링크를 등록해 두면 다음 실행부터도 자동으로 내 BGM 목록이 순환 재생되며, 오프라인 내장 록 BGM 9곡으로도 언제든 전환할 수 있습니다."},{question:"공격할 때와 수비할 때 조작키가 어떻게 다른가요?",answer:"왼손 5키(Q·E·A·S·D)와 방향키만으로 공수 모두 똑같이 조작합니다! [Q]=캐릭터·타겟 즉시 변경(공격 스냅 전 QB→세나→몬타→쿠리타 순환 / 수비 최단거리 선수 전환), [A]=추천 필살기(프리스냅 반전) + [A+←↑→↓]=비기 1~4번 발동, [E]=달리기(홀드) + E 누른 채 [S]=로빙패스·볼보호·하드카운트 / [D]=전력 다이브·태클·공버리기·타임아웃 / [Q]=라인맨(OL·DL) 전환 / [A]=오더블, [S]=스냅·패스·백토스·패스요청(수비 보조전환), [D]=돌파·점프캐치·페이크(수비 태클·점프인터셉트·헛! 점프)."},{question:'macOS에서 "손상된 앱" 또는 확인되지 않은 개발자 경고가 뜰 때',answer:"개인 빌드(Ad-hoc 서명)로 배포되어 Apple 공증 전에는 보안 경고가 뜰 수 있습니다. Applications 폴더로 옮긴 뒤 터미널에서 아래 명령어를 한 번 실행하면 바로 열립니다."},{question:"Windows SmartScreen 또는 Android 앱 설치 경고가 뜰 때",answer:'개인 개발자 서명 빌드이므로 Windows에서는 "추가 정보 → 실행", Android에서는 설정에서 "출처를 알 수 없는 앱 설치 허용"을 켜면 정상적으로 설치 및 실행됩니다.'}];function u(e,t=18,n=""){return`<svg class="icon ${n}" width="${t}" height="${t}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${e}</svg>`}const r={home:(e=18)=>u('<path d="M3 10.5L12 3l9 7.5" /><path d="M5 9.5V20h14V9.5" /><path d="M9.5 20v-6h5v6" />',e),playSolid:(e=16)=>`<svg class="icon" width="${e}" height="${e}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20" /></svg>`,film:(e=18)=>u('<rect x="2" y="4" width="20" height="16" rx="2.5" /><path d="M7 4v16" /><path d="M17 4v16" /><path d="M2 12h20" /><path d="M2 8h5" /><path d="M2 16h5" /><path d="M17 8h5" /><path d="M17 16h5" />',e),grid:(e=18)=>u('<rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" />',e),download:(e=18)=>u('<path d="M12 3v12" /><path d="M7 10l5 5 5-5" /><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />',e),sun:(e=17)=>u('<circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="M4.93 4.93l1.41 1.41" /><path d="M17.66 17.66l1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="M6.34 17.66l-1.41 1.41" /><path d="M19.07 4.93l-1.41 1.41" />',e),moon:(e=17)=>u('<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />',e),monitor:(e=18)=>u('<rect x="2" y="3" width="20" height="14" rx="2" /><path d="M8 21h8" /><path d="M12 17v4" />',e),smartphone:(e=18)=>u('<rect x="6" y="2" width="12" height="20" rx="2" /><path d="M12 18h.01" />',e),globe:(e=18)=>u('<circle cx="12" cy="12" r="10" /><path d="M2 12h20" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />',e),cube:(e=18)=>u('<path d="M12 2l8.5 5v10L12 22l-8.5-5V7L12 2z" /><path d="M12 22V12" /><path d="M20.5 7L12 12 3.5 7" />',e),external:(e=15)=>u('<path d="M15 3h6v6" /><path d="M10 14L21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />',e),close:(e=18)=>u('<path d="M18 6L6 18" /><path d="M6 6l12 12" />',e),arrowLeft:(e=18)=>u('<path d="M19 12H5" /><path d="M12 19l-7-7 7-7" />',e),arrowRight:(e=18)=>u('<path d="M5 12h14" /><path d="M12 5l7 7-7 7" />',e),chevronDown:(e=16)=>u('<path d="M6 9l6 6 6-6" />',e),copy:(e=15)=>u('<rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />',e),check:(e=15)=>u('<path d="M20 6L9 17l-5-5" />',e),menu:(e=20)=>u('<path d="M4 6h16" /><path d="M4 12h16" /><path d="M4 18h16" />',e),messageSquare:(e=18)=>u('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />',e),gamepad:(e=18)=>u('<rect x="2" y="6" width="20" height="12" rx="4" /><path d="M6 12h4" /><path d="M8 10v4" /><circle cx="15.5" cy="11" r="0.9" fill="currentColor" /><circle cx="18" cy="13" r="0.9" fill="currentColor" />',e),refresh:(e=15)=>u('<path d="M23 4v6h-6" /><path d="M1 20v-6h6" /><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10" /><path d="M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />',e),share:(e=15)=>u('<circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><path d="M8.59 13.51l6.83 3.98" /><path d="M15.41 6.51l-6.82 3.98" />',e)},ae="darkrabbitkr-oss/eyeshield21",Te=`https://api.github.com/repos/${ae}/issues?state=all&per_page=30`,Se=`https://github.com/${ae}/issues/new`,J=`https://github.com/${ae}/issues`,Ae="https://youtu.be/pjWFmug5nX4",pe="dr-es21-board-cache-v1",Pe=6e4,N={notice:{label:"공지",badgeClass:"board-badge-notice"},bug:{label:"버그 제보",badgeClass:"board-badge-bug",prefix:"[버그]",titlePlaceholder:"예: 4쿼터 종료 직전 패스 후 진행이 멈춤",bodyPlaceholder:"발생한 상황, 재현 순서, 사용 중인 기기/환경을 자세히 적어주세요."},typo:{label:"오타 · 고증",badgeClass:"board-badge-typo",prefix:"[오타/고증]",titlePlaceholder:"예: 원작 필살기 이름 또는 팀 로스터 오타 제보",bodyPlaceholder:"오타가 보이는 화면 위치와 올바른 표기를 알려주세요."},feature:{label:"업데이트 희망",badgeClass:"board-badge-feature",prefix:"[업데이트 희망]",titlePlaceholder:"예: 새 작전 플레이 추가 또는 편의 기능 제안",bodyPlaceholder:"추가되길 원하는 기능, 전술, 밸런스 의견을 적어주세요."},feedback:{label:"자유 의견",badgeClass:"board-badge-feedback",prefix:"[의견]",titlePlaceholder:"예: 플레이 소감 및 전체적인 의견",bodyPlaceholder:"게임을 즐기며 느낀 점이나 응원의 메시지를 남겨주세요."}},Be=["bug","typo","feature","feedback"];function I(e){return e.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function me(e){const t=e.trim();return t?I(t).replace(/\r?\n/g,"<br />"):'<span class="board-empty-inline">작성된 본문 내용이 없습니다.</span>'}function ge(e){return e==="darkrabbitkr-oss"?"Darkrabbit (개발자)":e||"익명"}function ue(e){if(!e)return"";const t=/^(\d{4})-(\d{2})-(\d{2})/.exec(e);return t?`${t[1]}. ${t[2]}. ${t[3]}.`:e.slice(0,10)}function Le(e){const t=new Set((Array.isArray(e)?e:[]).map(n=>String((n==null?void 0:n.name)??"").trim().toLowerCase()).filter(Boolean));return t.has("notice")?"notice":t.has("bug")?"bug":t.has("typo")?"typo":t.has("feature")?"feature":"feedback"}function ye(e){return[...e].sort((t,n)=>{const h=t.category==="notice"?0:1,l=n.category==="notice"?0:1;if(h!==l)return h-l;const d=t.state==="open"?0:1,b=n.state==="open"?0:1;return d!==b?d-b:n.number-t.number})}async function We(e=!1){if(!e)try{const d=sessionStorage.getItem(pe);if(d){const b=JSON.parse(d);if(b&&typeof b.fetchedAt=="number"&&Array.isArray(b.issues)&&Date.now()-b.fetchedAt<Pe)return ye(b.issues)}}catch{}const t=await fetch(Te,{headers:{Accept:"application/vnd.github+json"}});if(!t.ok)throw new Error(`GitHub Issues API HTTP ${t.status}`);const n=await t.json(),h=(Array.isArray(n)?n:[]).filter(d=>!d.pull_request&&typeof d.number=="number").map(d=>{var b;return{id:Number(d.id??0),number:Number(d.number??0),title:String(d.title??""),body:String(d.body??""),state:d.state==="closed"?"closed":"open",category:Le(d.labels),author:String(((b=d.user)==null?void 0:b.login)??""),createdAt:String(d.created_at??""),comments:Number(d.comments??0)||0,commentsUrl:String(d.comments_url??""),htmlUrl:String(d.html_url??J)}}),l=ye(h);try{sessionStorage.setItem(pe,JSON.stringify({fetchedAt:Date.now(),issues:l}))}catch{}return l}async function $e(e){if(!e)return[];const t=await fetch(e,{headers:{Accept:"application/vnd.github+json"}});if(!t.ok)throw new Error(`Comments HTTP ${t.status}`);const n=await t.json();return(Array.isArray(n)?n:[]).map(h=>{var l;return{id:Number(h.id??0),author:String(((l=h.user)==null?void 0:l.login)??""),createdAt:String(h.created_at??""),body:String(h.body??"")}})}function Oe(e){const t=N[e.category],n=e.title.trim(),h=n.startsWith("[")||!t.prefix?n:`${t.prefix} ${n}`,l=e.body.trim(),d=[`- 카테고리: ${t.label}`,`- 실행 환경: ${e.platform}`,`- 게임 버전: ${e.latestVersion}`,"","### 상세 내용",l||"(내용을 입력해 주세요)"].join(`
+`),b=new URLSearchParams({labels:e.category,title:h,body:d});return`${Se}?${b.toString()}`}function De(e,t){let n=[],h=!0,l=null,d="all",b="bug";const S=new Set,W=new Map,p=new Set,m=new Map;e.innerHTML=`
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">제보 · 의견 게시판</h2>
+        <p class="section-desc">버그·오타 제보, 원작 고증 수정, 업데이트 희망 사항을 자유롭게 남겨주세요. 등록된 글과 반영 상태가 실시간으로 표시됩니다.</p>
+      </div>
+      <div class="board-header-actions">
+        <button class="btn-chip btn-chip-secondary" id="board-refresh-btn" type="button">
+          ${r.refresh(14)}
+          <span>새로고침</span>
+        </button>
+        <a class="btn-chip btn-chip-secondary" href="${J}" target="_blank" rel="noopener noreferrer">
+          <span>GitHub 전체 보기</span>
+          ${r.external(13)}
+        </a>
+      </div>
+    </div>
+
+    <div class="board-grid">
+      <div class="board-feed-col">
+        <div class="filter-pills" id="board-filters" role="group" aria-label="게시판 카테고리 필터"></div>
+        <div class="board-status-banner" id="board-status-banner" hidden></div>
+        <div class="board-post-list" id="board-post-list" aria-live="polite"></div>
+      </div>
+
+      <aside class="board-composer-col" aria-label="새 제보 작성">
+        <div class="board-composer-head">
+          <h3>새 제보 · 의견 쓰기</h3>
+          <p>작성 후 아래 버튼을 누르면 입력한 내용이 그대로 채워진 GitHub 등록 화면이 열립니다.</p>
+        </div>
+
+        <form id="board-composer-form" class="board-form" novalidate>
+          <div class="board-field">
+            <span class="board-label">카테고리</span>
+            <div class="board-cat-pills" id="board-composer-cats" role="radiogroup" aria-label="제보 카테고리 선택">
+              ${Be.map((c,i)=>`
+                  <button
+                    type="button"
+                    class="board-cat-btn ${i===0?"is-active":""}"
+                    data-cat="${c}"
+                    role="radio"
+                    aria-checked="${i===0?"true":"false"}"
+                  >
+                    ${N[c].label}
+                  </button>
+                `).join("")}
+            </div>
+          </div>
+
+          <div class="board-field">
+            <label class="board-label" for="board-platform">실행 환경 <span class="tabular">(${I(t)})</span></label>
+            <select id="board-platform" class="board-input board-select">
+              <option value="Web (브라우저)">Web (브라우저)</option>
+              <option value="Windows (EXE)">Windows (EXE)</option>
+              <option value="macOS (DMG)">macOS (DMG)</option>
+              <option value="Android (APK)">Android (APK)</option>
+              <option value="기타 / 공통">기타 / 공통</option>
+            </select>
+          </div>
+
+          <div class="board-field">
+            <label class="board-label" for="board-title">제목</label>
+            <input
+              id="board-title"
+              class="board-input"
+              type="text"
+              maxlength="100"
+              required
+              placeholder="${I(N.bug.titlePlaceholder)}"
+            />
+          </div>
+
+          <div class="board-field">
+            <label class="board-label" for="board-body">상세 내용</label>
+            <textarea
+              id="board-body"
+              class="board-input board-textarea"
+              rows="5"
+              maxlength="2000"
+              placeholder="${I(N.bug.bodyPlaceholder)}"
+            ></textarea>
+          </div>
+
+          <p class="board-form-error" id="board-form-error" role="alert" hidden></p>
+
+          <button class="btn-primary board-submit-btn" type="submit">
+            ${r.messageSquare(16)}
+            <span>GitHub에 글 등록하기</span>
+            ${r.external(14)}
+          </button>
+        </form>
+
+        <div class="board-alt-box">
+          <strong>GitHub 계정이 없으신가요?</strong>
+          <p>로그인 없이 공식 유튜브 영상 댓글로 제보하셔도 확인 후 게임에 반영합니다.</p>
+          <a class="btn-chip btn-chip-secondary" href="${Ae}" target="_blank" rel="noopener noreferrer">
+            <span>유튜브 댓글로 제보하기 (@Darkrabbit-kr)</span>
+            ${r.external(13)}
+          </a>
+        </div>
+      </aside>
+    </div>
+  `;const y=e.querySelector("#board-filters"),G=e.querySelector("#board-status-banner"),$=e.querySelector("#board-post-list"),A=e.querySelector("#board-refresh-btn"),P=e.querySelector("#board-composer-form"),K=e.querySelector("#board-platform"),M=e.querySelector("#board-title"),O=e.querySelector("#board-body"),C=e.querySelector("#board-form-error"),_=[...e.querySelectorAll("#board-composer-cats .board-cat-btn")];function F(c){return c==="all"?n.length:n.filter(i=>i.category===c).length}function E(){if(!y)return;const c=[{key:"all",label:"전체"},{key:"bug",label:"버그 제보"},{key:"typo",label:"오타 · 고증"},{key:"feature",label:"업데이트 희망"},{key:"feedback",label:"자유 의견"}];y.innerHTML=c.map(i=>`
+          <button
+            type="button"
+            class="filter-btn ${d===i.key?"is-active":""}"
+            data-board-filter="${i.key}"
+          >
+            ${i.label} <span class="tabular">${F(i.key)}</span>
+          </button>
+        `).join("")}function B(c){if(c.comments===0)return"";if(p.has(c.number))return'<div class="board-comments-state">댓글을 불러오는 중...</div>';const i=m.get(c.number);if(i)return`<div class="board-comments-state">댓글을 불러오지 못했습니다 (${I(i)}). GitHub에서 직접 확인해 주세요.</div>`;const g=W.get(c.number);return!g||g.length===0?"":`
+      <div class="board-comments-list">
+        <div class="board-comments-heading tabular">댓글 ${g.length}</div>
+        ${g.map(k=>`
+              <div class="board-comment-item">
+                <div class="board-comment-meta">
+                  <strong>${I(ge(k.author))}</strong>
+                  <span class="tabular">${I(ue(k.createdAt))}</span>
+                </div>
+                <div class="board-comment-body">${me(k.body)}</div>
+              </div>
+            `).join("")}
+      </div>
+    `}function x(){if(!$||!G)return;if(l?(G.hidden=!1,G.innerHTML=`
+        <span>게시글 목록을 불러오는 중 일시적인 오류가 발생했습니다 (${I(l)}).</span>
+        <a href="${J}" target="_blank" rel="noopener noreferrer">GitHub에서 직접 보기</a>
+      `):(G.hidden=!0,G.innerHTML=""),h){$.innerHTML=`
+        <div class="board-empty-card">
+          <span>게시판 글을 불러오는 중입니다...</span>
+        </div>
+      `;return}const c=d==="all"?n:n.filter(i=>i.category===d);if(c.length===0){$.innerHTML=`
+        <div class="board-empty-card">
+          <strong>${d==="all"?"등록된 글이 아직 없습니다.":"선택한 카테고리에 등록된 글이 아직 없습니다."}</strong>
+          <p>오른쪽 작성 양식에서 첫 번째 제보나 의견을 남겨보세요!</p>
+        </div>
+      `;return}$.innerHTML=c.map(i=>{const g=N[i.category],k=S.has(i.number),D=i.category==="notice"?i.state==="closed"?"보관 공지":"필독 공지":i.state==="closed"?"반영 완료":"접수 중",U=i.state==="closed"?"board-state-closed":i.category==="notice"?"board-state-notice":"board-state-open";return`
+          <article class="board-post ${i.category==="notice"?"is-notice":""}" data-issue-number="${i.number}">
+            <button
+              type="button"
+              class="board-post-head"
+              data-toggle-issue="${i.number}"
+              aria-expanded="${k?"true":"false"}"
+            >
+              <div class="board-post-main">
+                <div class="board-post-badges">
+                  <span class="board-badge ${g.badgeClass}">${g.label}</span>
+                  <span class="board-state ${U}">${D}</span>
+                  <span class="board-issue-num tabular">#${i.number}</span>
+                </div>
+                <h3 class="board-post-title">${I(i.title)}</h3>
+                <div class="board-post-meta">
+                  <span>${I(ge(i.author))}</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular">${I(ue(i.createdAt))}</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular">댓글 ${i.comments}</span>
+                </div>
+              </div>
+              <span class="board-chevron ${k?"is-open":""}">${r.chevronDown(16)}</span>
+            </button>
+            <div class="board-post-body" ${k?"":"hidden"}>
+              <div class="board-post-content">${me(i.body)}</div>
+              ${B(i)}
+              <div class="board-post-actions">
+                <a class="btn-chip btn-chip-secondary" href="${I(i.htmlUrl)}" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub에서 댓글 달기</span>
+                  ${r.external(13)}
+                </a>
+              </div>
+            </div>
+          </article>
+        `}).join("")}async function L(c){if(!(c.comments===0||W.has(c.number)||p.has(c.number))){p.add(c.number),m.delete(c.number),x();try{const i=await $e(c.commentsUrl);W.set(c.number,i)}catch(i){m.set(c.number,i instanceof Error?i.message:"요청 오류")}finally{p.delete(c.number),x()}}}async function j(c=!1){h=!0,l=null,A&&(A.disabled=!0),E(),x();try{n=await We(c)}catch(i){l=i instanceof Error?i.message:"네트워크 오류",n=[]}finally{h=!1,A&&(A.disabled=!1),E(),x()}}y==null||y.addEventListener("click",c=>{const i=c.target.closest("[data-board-filter]");i&&(d=i.dataset.boardFilter||"all",E(),x())}),$==null||$.addEventListener("click",c=>{const i=c.target.closest("[data-toggle-issue]");if(!i)return;const g=Number(i.dataset.toggleIssue);if(Number.isFinite(g))if(S.has(g))S.delete(g),x();else{S.add(g),x();const k=n.find(D=>D.number===g);k&&L(k)}}),A==null||A.addEventListener("click",()=>{W.clear(),j(!0)}),_.forEach(c=>{c.addEventListener("click",()=>{const i=c.dataset.cat;if(!i)return;b=i,_.forEach(k=>{const D=k===c;k.classList.toggle("is-active",D),k.setAttribute("aria-checked",D?"true":"false")});const g=N[i];M&&g.titlePlaceholder&&(M.placeholder=g.titlePlaceholder),O&&g.bodyPlaceholder&&(O.placeholder=g.bodyPlaceholder)})}),P==null||P.addEventListener("submit",c=>{c.preventDefault();const i=(M==null?void 0:M.value.trim())??"",g=(O==null?void 0:O.value.trim())??"",k=(K==null?void 0:K.value)??"Web (브라우저)";if(!i){C&&(C.hidden=!1,C.textContent="제목을 한 줄 이상 입력해 주세요."),M==null||M.focus();return}C&&(C.hidden=!0,C.textContent="");const D=Oe({category:b,platform:k,latestVersion:t,title:i,body:g});P.dataset.lastIssueUrl=D,window.open(D,"_blank","noopener,noreferrer")}),j(!1)}const X="dr-owner-stats",fe="dr-es21-dl-cache-v2",Ie=6e4,Ge="https://api.github.com/repos/darkrabbitkr-oss/eyeshield21/releases?per_page=100";function q(e){return e.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}function Ke(e){const t=e.toLowerCase();return t.includes("-setup-")&&t.endsWith(".exe")?"Win 설치형":t.includes("-portable-")&&t.endsWith(".exe")?"Win 포터블":t.endsWith(".dmg")?"macOS DMG":t.endsWith(".apk")?"Android APK":e}function Ce(){try{const e=new URL(window.location.href),t=e.searchParams.get("stats");return t==="1"||t==="true"?(localStorage.setItem(X,"1"),e.searchParams.delete("stats"),window.history.replaceState({},"",e.pathname+e.search+e.hash)):(t==="0"||t==="false")&&(localStorage.removeItem(X),e.searchParams.delete("stats"),window.history.replaceState({},"",e.pathname+e.search+e.hash)),localStorage.getItem(X)==="1"}catch{return!1}}function ve(e){try{e?localStorage.setItem(X,"1"):localStorage.removeItem(X)}catch{}}function ke(){try{return localStorage.getItem(X)==="1"}catch{return!1}}async function _e(e=!1){if(!e)try{const m=sessionStorage.getItem(fe);if(m){const y=JSON.parse(m);if(y&&typeof y.fetchedAt=="number"&&Date.now()-y.fetchedAt<Ie)return y}}catch{}const t=await fetch(Ge,{headers:{Accept:"application/vnd.github+json"}});if(!t.ok)throw new Error(`GitHub API HTTP ${t.status}`);const n=await t.json(),h={winSetup:0,winPortable:0,macDmg:0,androidApk:0,other:0},l={winSetup:0,winPortable:0,macDmg:0,androidApk:0,other:0};let d=0,b=0,S=0;const W=(Array.isArray(n)?n:[]).map(m=>{const y=String(m.tag_name??""),G=m.published_at?m.published_at.slice(0,10):"",$=Array.isArray(m.assets)?m.assets:[],A=$.map(_=>Number(_.download_count??0)||0),P=A.length>=2?Math.min(...A):0;let K=0,M=0,O=0;const C=$.map(_=>{const F=String(_.name??""),E=Number(_.download_count??0)||0,B=Math.max(0,E-P),x=E-B;K+=E,M+=B,O+=x,d+=E,b+=B,S+=x;const L=F.toLowerCase();return L.includes("-setup-")&&L.endsWith(".exe")?(h.winSetup+=E,l.winSetup+=B):L.includes("-portable-")&&L.endsWith(".exe")?(h.winPortable+=E,l.winPortable+=B):L.endsWith(".dmg")?(h.macDmg+=E,l.macDmg+=B):L.endsWith(".apk")?(h.androidApk+=E,l.androidApk+=B):(h.other+=E,l.other+=B),{label:Ke(F),name:F,count:E,humanCount:B}});return{tag:y,publishedAt:G,total:K,humanTotal:M,botTotal:O,botSweepPerAsset:P,assets:C}}),p={total:d,humanTotal:b,botTotal:S,byPlatform:h,humanByPlatform:l,releases:W,fetchedAt:Date.now()};try{sessionStorage.setItem(fe,JSON.stringify(p))}catch{}return p}function He(e){try{return new Date(e).toLocaleTimeString("ko-KR",{hour:"2-digit",minute:"2-digit",second:"2-digit"})}catch{return""}}async function ee(e,t,n,h=!1){var l,d,b,S,W;e.hidden=!1,e.innerHTML=`
+    <div class="owner-stats-head">
+      <div>
+        <span class="pill pill-gold">OWNER STATS · 비공개 뷰</span>
+        <h3 class="owner-stats-title">실시간 누적 다운로드 현황</h3>
+      </div>
+      <div class="owner-stats-actions">
+        <button class="btn-chip btn-chip-secondary" id="owner-stats-hide" type="button">숨기기</button>
+      </div>
+    </div>
+    <p class="owner-stats-status">GitHub 릴리스 다운로드 집계를 불러오는 중...</p>
+  `,(l=e.querySelector("#owner-stats-hide"))==null||l.addEventListener("click",n);try{const p=await _e(h);if(!ke())return;t&&(t.textContent=`실유저 다운로드 ${p.humanTotal.toLocaleString("ko-KR")}회 (원본 ${p.total.toLocaleString("ko-KR")})`,t.hidden=!1),e.innerHTML=`
+      <div class="owner-stats-head">
+        <div>
+          <span class="pill pill-gold">OWNER STATS · 본인 브라우저 전용 (Alt+Shift+D)</span>
+          <h3 class="owner-stats-title">실시간 누적 다운로드 현황 (일괄 봇 스캔 차감)</h3>
+          <p class="owner-stats-meta">GitHub Releases 실측 · 4개 OS 일괄 크롤링(min 공통분 -${p.botTotal.toLocaleString("ko-KR")}회) 제외 실유저 추정 · 갱신 ${q(He(p.fetchedAt))}</p>
+        </div>
+        <div class="owner-stats-actions">
+          <button class="btn-chip" id="owner-stats-refresh" type="button">${r.download(13)}<span>새로고침</span></button>
+          <button class="btn-chip btn-chip-secondary" id="owner-stats-hide" type="button">숨기기</button>
+        </div>
+      </div>
+
+      <div class="owner-kpi-grid">
+        <div class="owner-kpi-cell owner-kpi-total">
+          <span class="spec-label">실유저 추정 누적</span>
+          <strong class="owner-kpi-val tabular">${p.humanTotal.toLocaleString("ko-KR")}회</strong>
+          <span class="owner-kpi-sub tabular">원본 ${p.total.toLocaleString("ko-KR")}회 · 봇 -${p.botTotal.toLocaleString("ko-KR")}</span>
+        </div>
+        <div class="owner-kpi-cell">
+          <span class="spec-label">Win 설치형</span>
+          <strong class="owner-kpi-val tabular">${p.humanByPlatform.winSetup.toLocaleString("ko-KR")}</strong>
+          <span class="owner-kpi-sub tabular">원본 ${p.byPlatform.winSetup.toLocaleString("ko-KR")}</span>
+        </div>
+        <div class="owner-kpi-cell">
+          <span class="spec-label">Win 포터블</span>
+          <strong class="owner-kpi-val tabular">${p.humanByPlatform.winPortable.toLocaleString("ko-KR")}</strong>
+          <span class="owner-kpi-sub tabular">원본 ${p.byPlatform.winPortable.toLocaleString("ko-KR")}</span>
+        </div>
+        <div class="owner-kpi-cell">
+          <span class="spec-label">macOS DMG</span>
+          <strong class="owner-kpi-val tabular">${p.humanByPlatform.macDmg.toLocaleString("ko-KR")}</strong>
+          <span class="owner-kpi-sub tabular">원본 ${p.byPlatform.macDmg.toLocaleString("ko-KR")}</span>
+        </div>
+        <div class="owner-kpi-cell">
+          <span class="spec-label">Android APK</span>
+          <strong class="owner-kpi-val tabular">${p.humanByPlatform.androidApk.toLocaleString("ko-KR")}</strong>
+          <span class="owner-kpi-sub tabular">원본 ${p.byPlatform.androidApk.toLocaleString("ko-KR")}</span>
+        </div>
+      </div>
+
+      <div class="owner-release-breakdown">
+        ${p.releases.map(m=>`
+          <div class="owner-rel-row${m.humanTotal>0?" owner-rel-row-active":""}">
+            <div class="owner-rel-head">
+              <strong class="tabular">${q(m.tag)}</strong>
+              <span class="owner-rel-total${m.humanTotal===0?" owner-rel-total-zero":""} tabular">실유저 ${m.humanTotal.toLocaleString("ko-KR")}회</span>
+              <span class="owner-rel-raw tabular">(원본 ${m.total.toLocaleString("ko-KR")} · 봇 -${m.botTotal.toLocaleString("ko-KR")})</span>
+            </div>
+            <div class="owner-rel-chips">
+              ${m.assets.map(y=>`<span class="owner-asset-chip${y.humanCount>0?" owner-asset-chip-human":""} tabular" title="${q(y.name)} (GitHub 원본 ${y.count}회, 일괄 봇스캔 -${m.botSweepPerAsset}회)">${q(y.label)} <b>${y.humanCount.toLocaleString("ko-KR")}</b><small>(원본 ${y.count.toLocaleString("ko-KR")})</small></span>`).join("")}
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    `,(d=e.querySelector("#owner-stats-refresh"))==null||d.addEventListener("click",()=>{ee(e,t,n,!0)}),(b=e.querySelector("#owner-stats-hide"))==null||b.addEventListener("click",n)}catch(p){const m=p instanceof Error?p.message:"요청 실패";e.innerHTML=`
+      <div class="owner-stats-head">
+        <div>
+          <span class="pill pill-gold">OWNER STATS · 본인 브라우저 전용</span>
+          <h3 class="owner-stats-title">다운로드 통계를 불러오지 못했습니다</h3>
+          <p class="owner-stats-meta">${q(m)} (잠시 후 새로고침해 주세요)</p>
+        </div>
+        <div class="owner-stats-actions">
+          <button class="btn-chip" id="owner-stats-refresh" type="button">새로고침</button>
+          <button class="btn-chip btn-chip-secondary" id="owner-stats-hide" type="button">숨기기</button>
+        </div>
+      </div>
+    `,(S=e.querySelector("#owner-stats-refresh"))==null||S.addEventListener("click",()=>{ee(e,t,n,!0)}),(W=e.querySelector("#owner-stats-hide"))==null||W.addEventListener("click",n)}}const Me="es21-portal-theme";function Re(){try{const e=localStorage.getItem(Me);if(e==="light"||e==="dark")return e}catch{}return"dark"}function Ee(e,t,n=!1){const h=new URLSearchParams({rel:"0",playsinline:"1"});return n&&h.set("autoplay","1"),`<iframe src="https://www.youtube.com/embed/${e}?${h.toString()}" title="${t}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`}function Fe(e){return e.youtubeId?e.aspect==="9/16"?`https://www.youtube.com/shorts/${e.youtubeId}`:`https://youtu.be/${e.youtubeId}`:""}function ze(e){return e.youtubeId?Ee(e.youtubeId,e.title,!1):`<video controls preload="metadata" poster="${e.poster}" src="${e.localSrc}"></video>`}function Ne(e){return e==="windows"||e==="macos"?r.monitor(15):e==="android"?r.smartphone(15):e==="web"?r.globe(15):r.cube(15)}function Xe(){const e=typeof navigator<"u"?navigator.userAgent:"";return/Android/i.test(e)?{label:"Android APK 받기",href:f.apkDirectUrl,filename:f.apkFilename}:/Windows|Win64|WOW64/i.test(e)?{label:"Windows EXE 받기",href:f.winSetupUrl,filename:f.winSetupFilename}:{label:"macOS DMG 받기",href:f.dmgDirectUrl,filename:f.dmgFilename}}function Z(e,t,n={}){const h=n.secondary?"btn-chip btn-chip-secondary":"btn-chip";if(n.downloadFilename)return`<a class="${h}" href="${t}" download="${n.downloadFilename}">${r.download(13)}<span>${e}</span></a>`;const l=n.external?'target="_blank" rel="noopener noreferrer"':"";return`<a class="${h}" href="${t}" ${l}><span>${e}</span>${r.external(13)}</a>`}function je(){var k,D,U,te,se,ie,le,re,de,ne,oe,ce,he;const e=document.getElementById("app");if(!e)return;let t=Re(),n=Q[0].id,h="all",l=null,d=!1,b=!1;const S=Xe();document.documentElement.setAttribute("data-theme",t),e.innerHTML=`
+    <header class="mobile-bar">
+      <a class="mobile-brand" href="#discover">
+        <img src="./media/icon.png" alt="아이실드 21 아이콘" />
+        <span>${f.shortTitle}</span>
+      </a>
+      <div class="mobile-actions">
+        <button class="icon-btn" id="mobile-theme-btn" type="button" aria-label="테마 전환">
+          ${t==="dark"?r.sun(17):r.moon(17)}
+        </button>
+        <button class="icon-btn" id="mobile-menu-btn" type="button" aria-label="메뉴 열기">
+          ${r.menu(19)}
+        </button>
+      </div>
+    </header>
+
+    <div class="portal-shell">
+      <aside class="sidebar" id="portal-sidebar" aria-label="주요 탐색">
+        <a class="brand-lockup" href="#discover">
+          <img class="brand-icon" src="./media/icon.png" alt="아이실드 21 앱 아이콘" />
+          <div class="brand-copy">
+            <span class="brand-name">${f.shortTitle}</span>
+            <span class="brand-tag">택티컬 풋볼 매니저</span>
+          </div>
+        </a>
+
+        <nav class="nav-group" id="sidebar-nav">
+          <a class="nav-link is-active" href="#discover" data-nav="discover">${r.home(17)}<span>홈 · 소개</span></a>
+          <a class="nav-link" href="#systems" data-nav="systems">${r.cube(17)}<span>핵심 시스템</span></a>
+          <a class="nav-link" href="#controls" data-nav="controls">${r.gamepad(17)}<span>조작 가이드</span></a>
+          <a class="nav-link" href="#videos" data-nav="videos">${r.film(17)}<span>영상관</span></a>
+          <a class="nav-link" href="#editions" data-nav="editions">${r.monitor(17)}<span>플랫폼</span></a>
+          <a class="nav-link" href="#preview" data-nav="preview">${r.grid(17)}<span>미리보기</span></a>
+          <a class="nav-link" href="#downloads" data-nav="downloads">${r.download(17)}<span>다운로드</span></a>
+          <a class="nav-link" href="#board" data-nav="board">${r.messageSquare(17)}<span>제보 · 게시판</span></a>
+        </nav>
+
+        <div class="sidebar-spacer"></div>
+
+        <div class="sidebar-actions">
+          <a class="repo-link" href="https://darkrabbitkr-oss.github.io/">
+            <span class="theme-btn-left">${r.globe(15)}<span>Darkrabbit 게임 목록</span></span>
+            ${r.arrowRight(14)}
+          </a>
+          <button class="theme-btn" id="theme-toggle-btn" type="button">
+            <span class="theme-btn-left">
+              <span id="theme-icon-slot">${t==="dark"?r.moon(16):r.sun(16)}</span>
+              <span id="theme-label-slot">${t==="dark"?"다크 스타디움":"라이트 데이"}</span>
+            </span>
+            <span class="pill tabular">${f.latestVersion}</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content" id="main-content">
+        <section id="discover" class="page-section">
+          <div class="hero-card">
+            <img class="hero-bg-pixel" src="./media/bg_eyeshield21_pixel.png" alt="데이몬 데빌 배츠 픽셀 키비주얼" />
+            <div class="hero-scrim"></div>
+            <div class="hero-inner">
+              <img class="hero-logo-img" src="./media/logo_eyeshield21_emblem.png" alt="아이실드 21 로고" />
+              <h1 class="hero-title">${f.heroHeadline}</h1>
+              <p class="hero-copy">${f.heroDescription}</p>
+              <div class="hero-cta-row">
+                <a class="btn-primary" href="./play/" target="_blank" rel="noopener noreferrer">
+                  ${r.playSolid(14)}
+                  <span>웹에서 바로 플레이</span>
+                </a>
+                <button class="btn-secondary" id="open-hero-trailer" type="button">
+                  ${r.film(15)}
+                  <span>소개 영상 · 00:31</span>
+                </button>
+                <a class="btn-secondary" href="#controls">
+                  ${r.gamepad(16)}
+                  <span>5키 조작 가이드</span>
+                </a>
+                <button class="btn-secondary" id="hero-share-btn" type="button">
+                  <span id="hero-share-icon">${r.share(15)}</span>
+                  <span id="hero-share-label">링크 공유</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="app-strip">
+            <div class="app-strip-top">
+              <div class="app-identity">
+                <img class="app-icon-lg" src="./media/icon.png" alt="아이실드 21 아이콘" />
+                <div class="app-title-stack">
+                  <h2>${f.gameTitle}</h2>
+                  <div class="app-meta-line">
+                    <span class="pill pill-crimson tabular">${f.latestVersion}</span>
+                    <span class="pill pill-gold tabular" id="owner-total-pill" hidden></span>
+                    <span>실시간 미식축구 전술 팬게임 · 전술 이해도 6성향 AI · 정발 리마스터 112종 컷인</span>
+                  </div>
+                </div>
+              </div>
+              <a class="btn-primary" href="${S.href}" download="${S.filename}">
+                ${r.download(16)}
+                <span>${S.label}</span>
+              </a>
+            </div>
+
+            <div class="specs-bar">
+              <div class="spec-cell">
+                <span class="spec-label">로스터 · 전술 AI</span>
+                <span class="spec-value tabular">42팀 · 871명 (6성향 IQ)</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">사쿠가 필살기 컷인</span>
+                <span class="spec-value tabular">정발 리마스터 112종</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">만화 스토리 · 사운드</span>
+                <span class="spec-value tabular">개편 15챕터 · 9곡 BGM</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">지원 환경 · 기본 조작</span>
+                <span class="spec-value">Win · Mac · APK · Web (5키)</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="systems" class="page-section">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">핵심 시스템 · 5대 게임 모드</h2>
+              <p class="section-desc">캐릭터마다 다른 두뇌 회전부터 대원 정발 리마스터 112종 컷인, 9곡 스포츠 록 BGM, 15챕터 만화 스토리와 42팀 감독 커리어까지 최신 빌드의 주요 특징입니다.</p>
+            </div>
+            <a class="btn-chip" href="#downloads">
+              <span>${f.latestVersion} 패치 내역</span>${r.arrowRight(13)}
+            </a>
+          </div>
+
+          <div class="ctrl-pillar-grid">
+            ${xe.map(a=>`
+                <article class="ctrl-pillar-card">
+                  <div class="ctrl-pillar-head">
+                    <span class="${a.pillTone==="crimson"?"pill pill-crimson":a.pillTone==="gold"?"pill pill-gold":"pill"}">${a.pillLabel}</span>
+                    <h3>${a.title}</h3>
+                  </div>
+                  <p>${a.description}</p>
+                </article>
+              `).join("")}
+          </div>
+        </section>
+
+        <section id="controls" class="page-section">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">초직관 5키 조작 가이드</h2>
+              <p class="section-desc">복잡한 단축키 암기 없이 왼손 5키(Q · E · A · S · D)와 오른손 방향키만으로 공격·수비·필살기 4종을 모두 다룹니다.</p>
+            </div>
+            <a class="btn-chip" href="./play/" target="_blank" rel="noopener noreferrer">
+              <span>웹에서 바로 체험</span>${r.external(13)}
+            </a>
+          </div>
+
+          <div class="ctrl-guide-deck">
+            <div class="ctrl-keycap-board" aria-label="기본 키보드 배치도">
+              <div class="ctrl-hand-col">
+                <span class="ctrl-hand-label">왼손 5키 (Q · E · A · S · D)</span>
+                <div class="keycap-rows">
+                  <div class="keycap-row">
+                    <div class="keycap-unit is-gold">
+                      <kbd>Q</kbd>
+                      <span>캐릭터·타겟 변경</span>
+                    </div>
+                    <div class="keycap-unit is-muted" title="기존 사용자용 모션/로빙 보조">
+                      <kbd>W</kbd>
+                      <span>모션 보조</span>
+                    </div>
+                    <div class="keycap-unit is-cobalt">
+                      <kbd>E</kbd>
+                      <span>달리기 + 조합</span>
+                    </div>
+                  </div>
+                  <div class="keycap-row keycap-row-shift">
+                    <div class="keycap-unit is-crimson">
+                      <kbd>A</kbd>
+                      <span>필살기 · 반전</span>
+                    </div>
+                    <div class="keycap-unit is-emerald">
+                      <kbd>S</kbd>
+                      <span>스냅 · 패스</span>
+                    </div>
+                    <div class="keycap-unit is-orange">
+                      <kbd>D</kbd>
+                      <span>돌파 · 태클</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ctrl-hand-col">
+                <span class="ctrl-hand-label">오른손 방향키 (이동 · 지향 · 비기 1~4번)</span>
+                <div class="arrow-cluster">
+                  <div class="arrow-top">
+                    <div class="keycap-unit is-arrow"><kbd>↑</kbd><span>A+↑ 비기 2</span></div>
+                  </div>
+                  <div class="arrow-bottom">
+                    <div class="keycap-unit is-arrow"><kbd>←</kbd><span>A+← 비기 1</span></div>
+                    <div class="keycap-unit is-arrow"><kbd>↓</kbd><span>A+↓ 궁극기 4</span></div>
+                    <div class="keycap-unit is-arrow"><kbd>→</kbd><span>A+→ 비기 3</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ctrl-pillar-grid">
+              <article class="ctrl-pillar-card">
+                <div class="ctrl-pillar-head">
+                  <span class="pill pill-gold">1버튼 즉시 반응</span>
+                  <h3><kbd>Q</kbd> 캐릭터 · 타겟 변경</h3>
+                </div>
+                <p>딜레이 없이 누르는 즉시 조종 캐릭터와 타겟이 바뀝니다. 공격 스냅 전에는 <strong>QB → 세나(RB) → 몬타(WR1) → 쿠리타(C/OL)</strong> 순으로 직접 조종할 선수를 고를 수 있고, 수비 시에는 공과 가장 가까운 수비수로 즉시 전환됩니다.</p>
+              </article>
+
+              <article class="ctrl-pillar-card">
+                <div class="ctrl-pillar-head">
+                  <span class="pill pill-crimson">방향키 멀티 비기</span>
+                  <h3><kbd>A</kbd> + <kbd>← ↑ → ↓</kbd> 필살기 1~4</h3>
+                </div>
+                <p><kbd>A</kbd>만 가볍게 누르면 현재 상황에 맞는 추천 필살기(스냅 전에는 포메이션 반전)가 나가며, <kbd>A</kbd>를 누른 채 방향키 <kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd><kbd>↓</kbd>를 누르면 이동 흔들림 없이 장착된 비기 1~4번을 직접 골라 터뜨립니다.</p>
+              </article>
+
+              <article class="ctrl-pillar-card">
+                <div class="ctrl-pillar-head">
+                  <span class="pill">자연스러운 달리기 변형</span>
+                  <h3><kbd>E</kbd> 달리기 중 조합 액션</h3>
+                </div>
+                <p>평소 <kbd>E</kbd>를 누르고 달리던 손 모양 그대로 다른 키를 누르면 심화 기술로 변합니다: <kbd>E+S</kbd> 로빙패스·볼보호·하드카운트, <kbd>E+D</kbd> 전력다이브·전력태클·공버리기·타임아웃, <kbd>E+Q</kbd> 라인맨(OL/DL) 직행, <kbd>E+A</kbd> 오더블.</p>
+              </article>
+            </div>
+
+            <div class="ctrl-side-compare">
+              <div class="ctrl-side-box is-offense">
+                <div class="ctrl-side-title">
+                  <span class="pill pill-gold">⚡ 공격 (OFFENSE)</span>
+                  <strong>패스 · 광속 돌파 · 콜 포 패스</strong>
+                </div>
+                <ul class="ctrl-kv-list">
+                  <li><span>스냅 전 캐릭터 직접 선택 / 인플레이 타겟 순환</span><span><kbd>Q</kbd></span></li>
+                  <li><span>스냅 · 방향키 지향 패스(홀드=총알) · 백토스 · 패스요청</span><span><kbd>S</kbd></span></li>
+                  <li><span>달리며 S = 로빙 롱패스(QB) · 볼보호/슬라이드 · 하드카운트</span><span><kbd>E+S</kbd></span></li>
+                  <li><span>돌파 · 태클 격파(연타) · 점프캐치 · 펌프페이크</span><span><kbd>D</kbd></span></li>
+                  <li><span>달리며 D = 전력 다이브 돌파 · 공 버리기(QB) · 타임아웃</span><span><kbd>E+D</kbd></span></li>
+                  <li><span>공격 라인맨(쿠리타 등 OL) 직행 전환 / 오더블</span><span><kbd>E+Q</kbd> <kbd>E+A</kbd></span></li>
+                </ul>
+              </div>
+
+              <div class="ctrl-side-box is-defense">
+                <div class="ctrl-side-title">
+                  <span class="pill pill-crimson">🛡 수비 (DEFENSE)</span>
+                  <strong>커서 전환 · 스트립 태클 · 인터셉트</strong>
+                </div>
+                <ul class="ctrl-kv-list">
+                  <li><span>공과 가장 가까운 수비 캐릭터 즉시 변경 (<kbd>S</kbd> 동일 지원)</span><span><kbd>Q</kbd></span></li>
+                  <li><span>전력 추격 · 각도 차단 달리기 (홀드)</span><span><kbd>E</kbd></span></li>
+                  <li><span>다이브 태클 · 볼 스트립 · 점프 인터셉트 · 헛! 점프</span><span><kbd>D</kbd></span></li>
+                  <li><span>달리며 D = 장거리 전력 다이브 태클 · 타임아웃(아이스 키커)</span><span><kbd>E+D</kbd></span></li>
+                  <li><span>수비 라인맨(가오우 등 DL) 패스러셔 직행 전환</span><span><kbd>E+Q</kbd> <kbd>E+S</kbd></span></li>
+                  <li><span>추천 수비 필살기(스냅 전 반전) / 수비 비기 1~4번</span><span><kbd>A</kbd> <kbd>A+←↑→↓</kbd></span></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="ctrl-pad-footnote">
+              <span><strong>게임패드 &amp; 모바일 완벽 지원:</strong> Xbox / DualSense 패드 자동 인식 및 개별 리매핑 지원 · 모바일/태블릿에서는 가상 조이스틱 방향 유지 + <code>필살·방향</code> 버튼 탭으로 비기 1~4번을 동일하게 발동할 수 있습니다. (환경 설정에서 클래식 방향키·WASD 프리셋도 언제든 선택 가능)</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="videos" class="page-section">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">트레일러 · 개발 영상관</h2>
+              <p class="section-desc">나레이션 없이 실제 경기, 컷인, 오리지널 사운드로 편집한 개발 영상을 바로 감상하세요.</p>
+            </div>
+          </div>
+
+          <div class="theater-grid">
+            <div class="theater-stage">
+              <div class="theater-viewport" id="theater-viewport"></div>
+              <div class="theater-caption">
+                <div>
+                  <div class="theater-caption-title" id="theater-title"></div>
+                  <div class="theater-caption-sub" id="theater-sub"></div>
+                </div>
+                <div class="theater-caption-actions">
+                  <span class="pill tabular" id="theater-badge"></span>
+                  <a class="btn-chip btn-chip-secondary" id="theater-yt-link" href="#" target="_blank" rel="noopener" hidden>
+                    <span>YouTube에서 보기</span>${r.external(13)}
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="playlist-col" id="video-playlist"></div>
+          </div>
+        </section>
+
+        <section id="editions" class="page-section">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">실행 환경별 배포</h2>
+              <p class="section-desc">Windows, macOS, Android 설치 파일을 페이지 이동 없이 바로 내려받거나 웹 브라우저에서 실행하세요.</p>
+            </div>
+            <div class="filter-pills" id="edition-filters" role="group" aria-label="플랫폼 필터">
+              <button class="filter-btn is-active" data-filter="all" type="button">전체 <span class="tabular">4</span></button>
+              <button class="filter-btn" data-filter="windows" type="button">Windows</button>
+              <button class="filter-btn" data-filter="macos" type="button">macOS</button>
+              <button class="filter-btn" data-filter="android" type="button">Android</button>
+              <button class="filter-btn" data-filter="web" type="button">Web</button>
+            </div>
+          </div>
+
+          <div class="editions-grid" id="editions-grid"></div>
+        </section>
+
+        <section id="preview" class="page-section">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">인게임 스크린샷 미리보기</h2>
+              <p class="section-desc">클릭하면 큰 화면으로 실게임 장면을 자세히 살펴볼 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="preview-grid"></div>
+        </section>
+
+        <section id="downloads" class="page-section">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">다운로드 및 버전 내역</h2>
+              <p class="section-desc">원하는 플랫폼 버튼을 누르면 즉시 파일이 다운로드되며, macOS 보안 해제 가이드를 함께 제공합니다.</p>
+            </div>
+          </div>
+
+          <div class="owner-stats-panel" id="owner-stats-panel" hidden></div>
+
+          <div class="releases-list" id="releases-list"></div>
+
+          <div class="gatekeeper-box">
+            <div>
+              <div class="spec-label">macOS 최초 실행 시 보안 경고 해제 명령어</div>
+              <div class="gatekeeper-code">${f.gatekeeperCmd}</div>
+            </div>
+            <button class="btn-copy" id="copy-gatekeeper-btn" type="button">
+              <span id="copy-icon-slot">${r.copy(15)}</span>
+              <span id="copy-label-slot">명령어 복사</span>
+            </button>
+          </div>
+
+          <div class="faq-list" id="faq-list"></div>
+        </section>
+
+        <section id="board" class="page-section">
+          <div id="feedback-board-root"></div>
+        </section>
+
+        <section id="global-overview" class="page-section global-overview-section" aria-label="Global Fan Overview">
+          <div class="global-card">
+            <div class="global-card-head">
+              <div>
+                <span class="pill pill-gold">GLOBAL · EN / 日本語</span>
+                <h2 class="global-card-title">Eyeshield 21: Tactical Football Manager — Free Fan Game</h2>
+              </div>
+              <div class="global-share-actions">
+                <button class="btn-chip" id="global-copy-url-btn" type="button">
+                  ${r.share(13)}
+                  <span id="global-copy-url-label">포털 주소 복사</span>
+                </button>
+                <a
+                  class="btn-chip btn-chip-secondary"
+                  href="https://twitter.com/intent/tweet?text=${encodeURIComponent("아이실드 21 무료 웹 팬게임 — 11 vs 11 실시간 미식축구 · 15챕터 스토리 · 112종 필살기 컷인 (v0.4.0) #아이실드21 #Eyeshield21")}&url=${encodeURIComponent("https://darkrabbitkr-oss.github.io/eyeshield21/")}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>X(트위터) 공유</span>${r.external(13)}
+                </a>
+              </div>
+            </div>
+            <div class="global-lang-grid">
+              <div class="global-lang-col" lang="en">
+                <span class="spec-label">ENGLISH OVERVIEW</span>
+                <p>
+                  <strong>Eyeshield 21: Tactical Football Manager (${f.latestVersion})</strong> is a 100% free,
+                  non-commercial fan-made 11v11 real-time American football action &amp; manager game. Play instantly in
+                  your browser (desktop or mobile) with 42 canon teams (871 players), 112 special move cut-ins, a
+                  15-chapter manga story campaign, halftime locker-room tactics, and custom All-Star teams.
+                </p>
+              </div>
+              <div class="global-lang-col" lang="ja">
+                <span class="spec-label">日本語概要</span>
+                <p>
+                  <strong>アイシールド21 タクティカル・フットボール・マネージャー (${f.latestVersion})</strong>
+                  は、インストール不要でブラウザから今すぐ遊べる完全無料の非公式ファンゲームです。11vs11リアルタイム試合、
+                  原作42チーム871選手、必殺技カットイン112種、15章ストーリー、監督モードを収録しています。
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="portal-footer">
+          <span>${f.legalNotice}</span>
+          <a href="#downloads">최신 빌드 ${f.latestVersion}</a>
+        </footer>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" id="trailer-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-trailer-title">
+      <div class="modal-panel">
+        <div class="modal-bar">
+          <span class="modal-bar-title" id="modal-trailer-title">아이실드 21 공식 소개 영상 · 00:31</span>
+          <button class="modal-close" id="close-trailer-modal" type="button" aria-label="영상 닫기">${r.close(18)}</button>
+        </div>
+        <div class="modal-video-wrap" id="modal-video-wrap"></div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop" id="lightbox-modal" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="modal-panel">
+        <div class="modal-bar">
+          <span class="modal-bar-title" id="lightbox-title">미리보기</span>
+          <button class="modal-close" id="close-lightbox-modal" type="button" aria-label="미리보기 닫기">${r.close(18)}</button>
+        </div>
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="./media/shot_cutin_d4d.jpg" alt="성야의 오의 · 데빌 4 디멘션" />
+          <div class="lightbox-foot">
+            <div>
+              <div class="theater-caption-title" id="lightbox-cap-title"></div>
+              <div class="theater-caption-sub" id="lightbox-cap-desc"></div>
+            </div>
+            <div class="lightbox-nav">
+              <button class="lightbox-btn" id="lightbox-prev" type="button" aria-label="이전 이미지">${r.arrowLeft(17)}</button>
+              <button class="lightbox-btn" id="lightbox-next" type="button" aria-label="다음 이미지">${r.arrowRight(17)}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;function W(){const a=Q.find(T=>T.id===n)||Q[0],o=document.getElementById("theater-viewport"),s=document.getElementById("theater-title"),v=document.getElementById("theater-sub"),w=document.getElementById("theater-badge"),H=document.getElementById("theater-yt-link"),z=document.getElementById("video-playlist");!o||!s||!v||!w||!z||(o.classList.toggle("is-vertical",a.aspect==="9/16"&&!a.youtubeId),o.innerHTML=ze(a),s.textContent=a.title,v.textContent=a.subtitle,w.textContent=`${a.aspect} · ${a.duration}`,H&&(a.youtubeId?(H.href=Fe(a),H.hidden=!1):H.hidden=!0),z.innerHTML=Q.map(T=>`
+      <button class="video-item ${T.id===a.id?"is-selected":""}" data-video-id="${T.id}" type="button">
+        <div class="video-thumb-wrap">
+          <img src="${T.poster}" alt="${T.title}" />
+          <span class="video-dur-badge tabular">${T.duration}</span>
+        </div>
+        <div class="video-item-meta">
+          <h3>${T.title}</h3>
+          <p>${T.subtitle}</p>
+        </div>
+      </button>
+    `).join("")+`
+      <div class="playlist-note">
+        <strong>개발 영상 업데이트:</strong> 실제 경기 플레이, 원작 필살기 컷인, 신규 빌드 프리뷰 영상이 순차적으로 추가됩니다.
+      </div>
+    `,z.querySelectorAll("[data-video-id]").forEach(T=>{T.addEventListener("click",()=>{const R=T.dataset.videoId;R&&R!==n&&(n=R,W())})}))}function p(){const a=document.getElementById("editions-grid");if(!a)return;const o=h==="all"?be:be.filter(s=>s.platformKey===h);a.innerHTML=o.map(s=>`
+      <article class="edition-card">
+        <div class="edition-media">
+          <img src="${s.image}" alt="${s.title}" />
+          <div class="edition-media-scrim"></div>
+          <span class="edition-media-tag">${Ne(s.platformKey)}<span>${s.platformLabel} · ${s.version}</span></span>
+        </div>
+        <div class="edition-body">
+          <h3>${s.title}</h3>
+          <p>${s.summary}</p>
+          <div class="edition-foot">
+            <span class="edition-req">${s.requirement} · ${s.sizeText}</span>
+            <div class="edition-actions">
+              ${Z(s.actionLabel,s.actionHref,{downloadFilename:s.downloadFilename,external:s.external})}
+              ${s.secondaryAction?Z(s.secondaryAction.label,s.secondaryAction.href,{downloadFilename:s.secondaryAction.downloadFilename,external:s.secondaryAction.external,secondary:!0}):""}
+            </div>
+          </div>
+        </div>
+      </article>
+    `).join("")}function m(){const a=document.getElementById("preview-grid");a&&(a.innerHTML=V.map((o,s)=>`
+      <button class="shot-card" type="button" data-shot-idx="${s}">
+        <div class="shot-thumb">
+          <img src="${o.image}" alt="${o.title}" loading="lazy" />
+        </div>
+        <div class="shot-meta">
+          <h3>${o.title}</h3>
+          <p>${o.caption}</p>
+        </div>
+      </button>
+    `).join(""),a.querySelectorAll("[data-shot-idx]").forEach(o=>{o.addEventListener("click",()=>{const s=Number(o.dataset.shotIdx??"0");P(s)})}))}function y(){const a=document.getElementById("releases-list"),o=document.getElementById("faq-list");if(a&&Y.length>0){const s=Y[0],v=Y.slice(1);a.innerHTML=`
+        <article class="release-row release-latest">
+          <div class="release-head">
+            <div class="release-title-group">
+              <span class="release-ver tabular">${s.version}</span>
+              <span class="pill pill-crimson">최신 · 권장 다운로드</span>
+              <span class="release-sub tabular">${s.platform} · ${s.sizeText} · ${s.date}</span>
+            </div>
+            <div class="release-downloads">
+              ${s.downloads.map(w=>Z(w.label,w.href,{downloadFilename:w.filename,secondary:!w.primary})).join("")}
+            </div>
+          </div>
+          <ul class="release-notes">
+            ${s.highlights.map(w=>`<li>${w}</li>`).join("")}
+          </ul>
+        </article>
+        ${v.length>0?`
+          <details class="past-releases-details">
+            <summary>
+              <span>이전 업데이트 변경 이력 보기 (${v.length}개 버전)</span>
+              ${r.chevronDown(15)}
+            </summary>
+            <div class="past-releases-list">
+              ${v.map(w=>`
+                <article class="past-release-row">
+                  <div class="release-title-group">
+                    <span class="release-ver tabular">${w.version}</span>
+                    <span class="release-sub tabular">${w.date}</span>
+                  </div>
+                  <ul class="release-notes">
+                    ${w.highlights.map(H=>`<li>${H}</li>`).join("")}
+                  </ul>
+                </article>
+              `).join("")}
+            </div>
+          </details>
+        `:""}
+      `}o&&(o.innerHTML=we.map((s,v)=>`
+        <details class="faq-item" ${v===0?"open":""}>
+          <summary>
+            <span>${s.question}</span>
+            ${r.chevronDown(16)}
+          </summary>
+          <div class="faq-body">${s.answer}</div>
+        </details>
+      `).join(""))}function G(a){t=a,document.documentElement.setAttribute("data-theme",a);try{localStorage.setItem(Me,a)}catch{}const o=document.getElementById("theme-icon-slot"),s=document.getElementById("theme-label-slot"),v=document.getElementById("mobile-theme-btn");o&&(o.innerHTML=a==="dark"?r.moon(16):r.sun(16)),s&&(s.textContent=a==="dark"?"다크 스타디움":"라이트 데이"),v&&(v.innerHTML=a==="dark"?r.sun(17):r.moon(17))}function $(){const a=document.getElementById("trailer-modal"),o=document.getElementById("modal-video-wrap");if(!a||!o)return;const s=Q[0];s.youtubeId?o.innerHTML=Ee(s.youtubeId,s.title,!0):o.innerHTML=`<video controls autoplay playsinline src="${s.localSrc}" poster="${s.poster}"></video>`,a.hidden=!1}function A(){const a=document.getElementById("trailer-modal"),o=document.getElementById("modal-video-wrap");!a||!o||(a.hidden=!0,o.innerHTML="")}function P(a){const o=document.getElementById("lightbox-modal"),s=document.getElementById("lightbox-img"),v=document.getElementById("lightbox-cap-title"),w=document.getElementById("lightbox-cap-desc"),H=document.getElementById("lightbox-title");if(!o||!s||!v||!w||!H)return;const z=V.length,T=(a%z+z)%z;l=T;const R=V[T];s.src=R.image,s.alt=R.title,H.textContent=`${T+1} / ${z} · ${R.title}`,v.textContent=R.title,w.textContent=R.caption,o.hidden=!1}function K(){const a=document.getElementById("lightbox-modal");a&&(a.hidden=!0),l=null}(k=document.getElementById("theme-toggle-btn"))==null||k.addEventListener("click",()=>{G(t==="dark"?"light":"dark")}),(D=document.getElementById("mobile-theme-btn"))==null||D.addEventListener("click",()=>{G(t==="dark"?"light":"dark")});const M=document.getElementById("portal-sidebar");(U=document.getElementById("mobile-menu-btn"))==null||U.addEventListener("click",()=>{d=!d,M==null||M.classList.toggle("is-open",d)}),document.querySelectorAll("#sidebar-nav .nav-link").forEach(a=>{a.addEventListener("click",()=>{d=!1,M==null||M.classList.remove("is-open")})}),(te=document.getElementById("open-hero-trailer"))==null||te.addEventListener("click",$),(se=document.getElementById("close-trailer-modal"))==null||se.addEventListener("click",A),(ie=document.getElementById("trailer-modal"))==null||ie.addEventListener("click",a=>{a.target===a.currentTarget&&A()}),(le=document.getElementById("close-lightbox-modal"))==null||le.addEventListener("click",K),(re=document.getElementById("lightbox-modal"))==null||re.addEventListener("click",a=>{a.target===a.currentTarget&&K()}),(de=document.getElementById("lightbox-prev"))==null||de.addEventListener("click",()=>{l!==null&&P(l-1)}),(ne=document.getElementById("lightbox-next"))==null||ne.addEventListener("click",()=>{l!==null&&P(l+1)}),document.addEventListener("keydown",a=>{if(a.altKey&&a.shiftKey&&(a.key==="D"||a.key==="d")){a.preventDefault(),i();return}a.key==="Escape"?(A(),K()):l!==null&&a.key==="ArrowLeft"?P(l-1):l!==null&&a.key==="ArrowRight"&&P(l+1)}),document.querySelectorAll("#edition-filters .filter-btn").forEach(a=>{a.addEventListener("click",()=>{h=a.dataset.filter??"all",document.querySelectorAll("#edition-filters .filter-btn").forEach(s=>{s.classList.toggle("is-active",s===a)}),p()})}),(oe=document.getElementById("copy-gatekeeper-btn"))==null||oe.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(f.gatekeeperCmd),b=!0;const a=document.getElementById("copy-icon-slot"),o=document.getElementById("copy-label-slot");a&&(a.innerHTML=r.check(15)),o&&(o.textContent="복사 완료"),setTimeout(()=>{b&&(b=!1,a&&(a.innerHTML=r.copy(15)),o&&(o.textContent="명령어 복사"))},2e3)}catch{}});const O="https://darkrabbitkr-oss.github.io/eyeshield21/",C="아이실드 21 팬게임 — 무료 웹 바로 플레이 (v0.4.0)",_="설치 없이 웹에서 바로 즐기는 아이실드 21 11 vs 11 실시간 미식축구 팬게임! 15챕터 스토리 · 112종 필살기 · 42팀 871명";async function F(a,o,s){if(typeof navigator<"u"&&typeof navigator.share=="function")try{await navigator.share({title:C,text:_,url:O});return}catch(v){if(v instanceof DOMException&&v.name==="AbortError")return}try{await navigator.clipboard.writeText(O),o&&(o.innerHTML=r.check(15)),a&&(a.textContent="주소 복사 완료!"),setTimeout(()=>{o&&(o.innerHTML=r.share(15)),a&&(a.textContent=s)},2200)}catch{window.prompt("포털 주소를 복사해 공유하세요:",O)}}(ce=document.getElementById("hero-share-btn"))==null||ce.addEventListener("click",()=>{F(document.getElementById("hero-share-label"),document.getElementById("hero-share-icon"),"링크 공유")}),(he=document.getElementById("global-copy-url-btn"))==null||he.addEventListener("click",()=>{F(document.getElementById("global-copy-url-label"),null,"포털 주소 복사")});const E=[...document.querySelectorAll("#sidebar-nav .nav-link")],B=new IntersectionObserver(a=>{for(const o of a)if(o.isIntersecting){const s=o.target.id;E.forEach(v=>v.classList.toggle("is-active",v.dataset.nav===s))}},{rootMargin:"-22% 0px -65% 0px",threshold:.05});["discover","systems","controls","videos","editions","preview","downloads","board"].forEach(a=>{const o=document.getElementById(a);o&&B.observe(o)});const x=document.getElementById("owner-stats-panel"),L=document.getElementById("owner-total-pill");function j(){ve(!1),x&&(x.hidden=!0,x.innerHTML=""),L&&(L.hidden=!0,L.textContent="")}function c(a=!1){x&&(ve(!0),ee(x,L,j,a))}function i(){ke()?j():c(!0)}W(),p(),m(),y();const g=document.getElementById("feedback-board-root");g&&De(g,f.latestVersion),Ce()&&c(!1)}je();
