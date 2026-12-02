@@ -2214,3 +2214,68 @@ button {
     scroll-behavior: auto !important;
   }
 }
+
+/* Global EN/JP SEO Overview & Share Bar */
+.global-overview-section {
+  padding-top: 8px;
+}
+
+.global-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.global-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.global-card-title {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.global-share-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.global-lang-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.global-lang-col {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.global-lang-col p {
+  font-size: 0.84rem;
+  line-height: 1.62;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 780px) {
+  .global-lang-grid {
+    grid-template-columns: 1fr;
+  }
+}

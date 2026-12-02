@@ -188,6 +188,10 @@ function mount(): void {
                   ${ICONS.gamepad(16)}
                   <span>5키 조작 가이드</span>
                 </a>
+                <button class="btn-secondary" id="hero-share-btn" type="button">
+                  <span id="hero-share-icon">${ICONS.share(15)}</span>
+                  <span id="hero-share-label">링크 공유</span>
+                </button>
               </div>
             </div>
           </div>
@@ -476,6 +480,50 @@ function mount(): void {
 
         <section id="board" class="page-section">
           <div id="feedback-board-root"></div>
+        </section>
+
+        <section id="global-overview" class="page-section global-overview-section" aria-label="Global Fan Overview">
+          <div class="global-card">
+            <div class="global-card-head">
+              <div>
+                <span class="pill pill-gold">GLOBAL · EN / 日本語</span>
+                <h2 class="global-card-title">Eyeshield 21: Tactical Football Manager — Free Fan Game</h2>
+              </div>
+              <div class="global-share-actions">
+                <button class="btn-chip" id="global-copy-url-btn" type="button">
+                  ${ICONS.share(13)}
+                  <span id="global-copy-url-label">포털 주소 복사</span>
+                </button>
+                <a
+                  class="btn-chip btn-chip-secondary"
+                  href="https://twitter.com/intent/tweet?text=${encodeURIComponent('아이실드 21 무료 웹 팬게임 — 11 vs 11 실시간 미식축구 · 15챕터 스토리 · 112종 필살기 컷인 (v0.4.0) #아이실드21 #Eyeshield21')}&url=${encodeURIComponent('https://darkrabbitkr-oss.github.io/eyeshield21/')}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>X(트위터) 공유</span>${ICONS.external(13)}
+                </a>
+              </div>
+            </div>
+            <div class="global-lang-grid">
+              <div class="global-lang-col" lang="en">
+                <span class="spec-label">ENGLISH OVERVIEW</span>
+                <p>
+                  <strong>Eyeshield 21: Tactical Football Manager (${PORTAL_META.latestVersion})</strong> is a 100% free,
+                  non-commercial fan-made 11v11 real-time American football action &amp; manager game. Play instantly in
+                  your browser (desktop or mobile) with 42 canon teams (871 players), 112 special move cut-ins, a
+                  15-chapter manga story campaign, halftime locker-room tactics, and custom All-Star teams.
+                </p>
+              </div>
+              <div class="global-lang-col" lang="ja">
+                <span class="spec-label">日本語概要</span>
+                <p>
+                  <strong>アイシールド21 タクティカル・フットボール・マネージャー (${PORTAL_META.latestVersion})</strong>
+                  は、インストール不要でブラウザから今すぐ遊べる完全無料の非公式ファンゲームです。11vs11リアルタイム試合、
+                  原作42チーム871選手、必殺技カットイン112種、15章ストーリー、監督モードを収録しています。
+                </p>
+              </div>
+            </div>
+          </div>
         </section>
 
         <footer class="portal-footer">
@@ -863,6 +911,49 @@ function mount(): void {
     } catch {
       // ignore clipboard block
     }
+  });
+
+  const SHARE_URL = 'https://darkrabbitkr-oss.github.io/eyeshield21/';
+  const SHARE_TITLE = '아이실드 21 팬게임 — 무료 웹 바로 플레이 (v0.4.0)';
+  const SHARE_TEXT =
+    '설치 없이 웹에서 바로 즐기는 아이실드 21 11 vs 11 실시간 미식축구 팬게임! 15챕터 스토리 · 112종 필살기 · 42팀 871명';
+
+  async function sharePortal(labelEl: HTMLElement | null, iconEl: HTMLElement | null, resetText: string): Promise<void> {
+    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title: SHARE_TITLE, text: SHARE_TEXT, url: SHARE_URL });
+        return;
+      } catch (err) {
+        if (err instanceof DOMException && err.name === 'AbortError') return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(SHARE_URL);
+      if (iconEl) iconEl.innerHTML = ICONS.check(15);
+      if (labelEl) labelEl.textContent = '주소 복사 완료!';
+      setTimeout(() => {
+        if (iconEl) iconEl.innerHTML = ICONS.share(15);
+        if (labelEl) labelEl.textContent = resetText;
+      }, 2200);
+    } catch {
+      window.prompt('포털 주소를 복사해 공유하세요:', SHARE_URL);
+    }
+  }
+
+  document.getElementById('hero-share-btn')?.addEventListener('click', () => {
+    void sharePortal(
+      document.getElementById('hero-share-label'),
+      document.getElementById('hero-share-icon'),
+      '링크 공유',
+    );
+  });
+
+  document.getElementById('global-copy-url-btn')?.addEventListener('click', () => {
+    void sharePortal(
+      document.getElementById('global-copy-url-label'),
+      null,
+      '포털 주소 복사',
+    );
   });
 
   // Scroll spy for sidebar active indicator
