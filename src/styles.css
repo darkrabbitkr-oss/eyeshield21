@@ -1963,15 +1963,67 @@ button {
 /* Footer */
 .portal-footer {
   margin-top: 56px;
-  padding-top: 22px;
+  padding-top: 24px;
   border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 0.82rem;
+  color: var(--ink-subtle);
+}
+
+.footer-legal-box {
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-legal-title {
+  font-size: 0.86rem;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.footer-legal-body {
+  margin: 0;
+  font-size: 0.81rem;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+
+.footer-legal-copy {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-subtle);
+}
+
+.footer-bottom-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
-  font-size: 0.82rem;
-  color: var(--ink-subtle);
+}
+
+.footer-links-inline {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer-links-inline a {
+  color: var(--ink-muted);
+  transition: color 0.15s ease;
+}
+
+.footer-links-inline a:hover {
+  color: var(--gold);
 }
 
 /* Cinema Modal & Lightbox */

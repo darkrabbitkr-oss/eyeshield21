@@ -93,7 +93,7 @@ export const PORTAL_META = {
   apkFilename: 'Eyeshield21-TacticalManager-0.4.1-android.apk',
   gatekeeperCmd: 'xattr -cr "/Applications/EYESHIELD 21.app"',
   legalNotice:
-    '비공식 팬메이드 프로젝트 · Eyeshield 21 © Riichiro Inagaki, Yusuke Murata / Shueisha',
+    '© Riichiro Inagaki, Yusuke Murata / SHUEISHA, TV TOKYO, NAS, GALLOP',
 };
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [

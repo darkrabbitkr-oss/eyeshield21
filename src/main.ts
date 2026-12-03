@@ -527,8 +527,21 @@ function mount(): void {
         </section>
 
         <footer class="portal-footer">
-          <span>${PORTAL_META.legalNotice}</span>
-          <a href="#downloads">최신 빌드 ${PORTAL_META.latestVersion}</a>
+          <div class="footer-legal-box" role="note" aria-label="비영리 팬게임 및 저작권 고지">
+            <strong class="footer-legal-title">비영리 팬게임 · 원저작권자 권리 귀속 고지</strong>
+            <p class="footer-legal-body">
+              본 프로젝트는 비영리·비상업 개인 팬게임이며, 『아이실드 21(EYESHIELD 21)』의 캐릭터·스토리·원작 만화 이미지·음원 등 모든 저작권 및 지식재산권은 원작자 이나가키 리이치로(Riichiro Inagaki)·무라타 유스케(Yusuke Murata), 출판사 슈에이샤(SHUEISHA), TV 도쿄(TV TOKYO), NAS, 갤럽(GALLOP) 및 각 원저작권자에게 귀속됩니다. (한국 정발: 대원씨아이) 원저작권자의 요청 시 즉시 배포를 중단·삭제합니다.
+            </p>
+            <p class="footer-legal-copy">${PORTAL_META.legalNotice}</p>
+          </div>
+          <div class="footer-bottom-row">
+            <span>Darkrabbit Fan Game Archive · Non-Commercial Fan Project</span>
+            <div class="footer-links-inline">
+              <a href="https://darkrabbitkr-oss.github.io/">Darkrabbit 메인 허브</a>
+              <a href="https://darkrabbitkr-oss.github.io/onepiece/">원피스 : 위대한 항해</a>
+              <a href="#downloads">최신 빌드 ${PORTAL_META.latestVersion}</a>
+            </div>
+          </div>
         </footer>
       </main>
     </div>
