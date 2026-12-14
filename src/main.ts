@@ -52,7 +52,7 @@ function renderVideoPlayerHtml(video: PortalVideo): string {
   if (video.youtubeId) {
     return buildYoutubeEmbedIframe(video.youtubeId, video.title, false);
   }
-  return `<video controls preload="metadata" poster="${video.poster}" src="${video.localSrc}"></video>`;
+  return `<video controls playsinline preload="metadata" poster="${video.poster}" src="${video.localSrc}"></video>`;
 }
 
 function editionIcon(key: string): string {
@@ -182,7 +182,7 @@ function mount(): void {
                 </a>
                 <button class="btn-secondary" id="open-hero-trailer" type="button">
                   ${ICONS.film(15)}
-                  <span>소개 영상 · 00:31</span>
+                  <span>소개 영상 · ${PORTAL_VIDEOS[0].duration}</span>
                 </button>
                 <a class="btn-secondary" href="#controls">
                   ${ICONS.gamepad(16)}
@@ -205,7 +205,7 @@ function mount(): void {
                   <div class="app-meta-line">
                     <span class="pill pill-crimson tabular">${PORTAL_META.latestVersion}</span>
                     <span class="pill pill-gold tabular" id="owner-total-pill" hidden></span>
-                    <span>실시간 미식축구 전술 팬게임 · 전술 이해도 6성향 AI · 정발 리마스터 112종 컷인</span>
+                    <span>4K 3D HD-2D 구장 · 무계정 온라인 1:1 PvP · 리얼 볼 물리 · 정발 리마스터 112종 컷인</span>
                   </div>
                 </div>
               </div>
@@ -217,20 +217,20 @@ function mount(): void {
 
             <div class="specs-bar">
               <div class="spec-cell">
-                <span class="spec-label">로스터 · 전술 AI</span>
-                <span class="spec-value tabular">42팀 · 871명 (6성향 IQ)</span>
+                <span class="spec-label">그래픽 · 온라인 대전</span>
+                <span class="spec-value tabular">4K 3D HD-2D · 무계정 1:1 PvP</span>
               </div>
               <div class="spec-cell">
-                <span class="spec-label">사쿠가 필살기 컷인</span>
-                <span class="spec-value tabular">정발 리마스터 112종</span>
+                <span class="spec-label">로스터 · 사쿠가 컷인</span>
+                <span class="spec-value tabular">42팀 871명 · 112종 컷인</span>
               </div>
               <div class="spec-cell">
-                <span class="spec-label">만화 스토리 · 사운드</span>
-                <span class="spec-value tabular">개편 15챕터 · 9곡 BGM</span>
+                <span class="spec-label">스토리 · 오프라인 OST</span>
+                <span class="spec-value tabular">15챕터(★45) · 25곡 내장</span>
               </div>
               <div class="spec-cell">
-                <span class="spec-label">지원 환경 · 기본 조작</span>
-                <span class="spec-value">Win · Mac · APK · Web (5키)</span>
+                <span class="spec-label">지원 환경 · 품질 검증</span>
+                <span class="spec-value">Win · Mac · APK · Web (412 테스트)</span>
               </div>
             </div>
           </div>
@@ -239,8 +239,8 @@ function mount(): void {
         <section id="systems" class="page-section">
           <div class="section-header">
             <div>
-              <h2 class="section-title">핵심 시스템 · 5대 게임 모드</h2>
-              <p class="section-desc">캐릭터마다 다른 두뇌 회전부터 대원 정발 리마스터 112종 컷인, 9곡 스포츠 록 BGM, 15챕터 만화 스토리와 42팀 감독 커리어까지 최신 빌드의 주요 특징입니다.</p>
+              <h2 class="section-title">핵심 시스템 · 최신 업그레이드</h2>
+              <p class="section-desc">완전 무계정 WebRTC 온라인 1:1 PvP, 네이티브 4K 3D HD-2D 7대 구장, v0.6.1 온사이드 땅 맞추기·루즈볼·팁볼 물리, 112종 정발 컷인과 42팀 감독 커리어까지 최신 빌드의 핵심 특징입니다.</p>
             </div>
             <a class="btn-chip" href="#downloads">
               <span>${PORTAL_META.latestVersion} 패치 내역</span>${ICONS.arrowRight(13)}
@@ -352,7 +352,7 @@ function mount(): void {
                   <span class="pill">자연스러운 달리기 변형</span>
                   <h3><kbd>E</kbd> 달리기 중 조합 액션</h3>
                 </div>
-                <p>평소 <kbd>E</kbd>를 누르고 달리던 손 모양 그대로 다른 키를 누르면 심화 기술로 변합니다: <kbd>E+S</kbd> 로빙패스·볼보호·하드카운트, <kbd>E+D</kbd> 전력다이브·전력태클·공버리기·타임아웃, <kbd>E+Q</kbd> 라인맨(OL/DL) 직행, <kbd>E+A</kbd> 오더블.</p>
+                <p>평소 <kbd>E</kbd>를 누르고 달리던 손 모양 그대로 조합하며, 킥오프·온사이드 시에는 <kbd>↑/↓</kbd>로 땅 착지 방향을 조준하고 <kbd>S/D</kbd> 차징으로 원하는 지점을 정확히 맞춥니다. 타임아웃은 전용 <kbd>T</kbd>, 수비 볼호크는 <kbd>W</kbd>, 패스 쳐내기는 <kbd>S</kbd>로 분리되어 오작동이 없습니다.</p>
               </article>
             </div>
 
@@ -367,8 +367,8 @@ function mount(): void {
                   <li><span>스냅 · 방향키 지향 패스(홀드=총알) · 백토스 · 패스요청</span><span><kbd>S</kbd></span></li>
                   <li><span>달리며 S = 로빙 롱패스(QB) · 볼보호/슬라이드 · 하드카운트</span><span><kbd>E+S</kbd></span></li>
                   <li><span>돌파 · 태클 격파(연타) · 점프캐치 · 펌프페이크</span><span><kbd>D</kbd></span></li>
-                  <li><span>달리며 D = 전력 다이브 돌파 · 공 버리기(QB) · 타임아웃</span><span><kbd>E+D</kbd></span></li>
-                  <li><span>공격 라인맨(쿠리타 등 OL) 직행 전환 / 오더블</span><span><kbd>E+Q</kbd> <kbd>E+A</kbd></span></li>
+                  <li><span>달리며 D = 전력 다이브 돌파 · 공 버리기(QB) · 전용 타임아웃 <kbd>T</kbd></span><span><kbd>E+D</kbd> <kbd>T</kbd></span></li>
+                  <li><span>킥오프·온사이드 땅 맞추기 조준(10야드선 · 11~14YD 황금 지점)</span><span><kbd>↑↓</kbd> <kbd>S/D</kbd></span></li>
                 </ul>
               </div>
 
@@ -380,8 +380,8 @@ function mount(): void {
                 <ul class="ctrl-kv-list">
                   <li><span>공과 가장 가까운 수비 캐릭터 즉시 변경 (<kbd>S</kbd> 동일 지원)</span><span><kbd>Q</kbd></span></li>
                   <li><span>전력 추격 · 각도 차단 달리기 (홀드)</span><span><kbd>E</kbd></span></li>
-                  <li><span>다이브 태클 · 볼 스트립 · 점프 인터셉트 · 헛! 점프</span><span><kbd>D</kbd></span></li>
-                  <li><span>달리며 D = 장거리 전력 다이브 태클 · 타임아웃(아이스 키커)</span><span><kbd>E+D</kbd></span></li>
+                  <li><span>볼호크 인터셉트 <kbd>W</kbd> · 패스 쳐내기/전환 <kbd>S</kbd> · 공중 팁볼 추격</span><span><kbd>W</kbd> <kbd>S</kbd></span></li>
+                  <li><span>달리며 D = 장거리 다이브 태클 · <kbd>Shift+D</kbd> 히트스틱 · <kbd>T</kbd> 타임아웃</span><span><kbd>E+D</kbd> <kbd>T</kbd></span></li>
                   <li><span>수비 라인맨(가오우 등 DL) 패스러셔 직행 전환</span><span><kbd>E+Q</kbd> <kbd>E+S</kbd></span></li>
                   <li><span>추천 수비 필살기(스냅 전 반전) / 수비 비기 1~4번</span><span><kbd>A</kbd> <kbd>A+←↑→↓</kbd></span></li>
                 </ul>
@@ -496,7 +496,7 @@ function mount(): void {
                 </button>
                 <a
                   class="btn-chip btn-chip-secondary"
-                  href="https://twitter.com/intent/tweet?text=${encodeURIComponent('아이실드 21 무료 웹 팬게임 — 11 vs 11 실시간 미식축구 · 15챕터 스토리 · 112종 필살기 컷인 (v0.4.0) #아이실드21 #Eyeshield21')}&url=${encodeURIComponent('https://darkrabbitkr-oss.github.io/eyeshield21/')}"
+                  href="https://twitter.com/intent/tweet?text=${encodeURIComponent(`아이실드 21 무료 웹 팬게임 — 4K 3D HD-2D · 무계정 온라인 1:1 PvP · 리얼 볼 물리 · 112종 필살기 컷인 (${PORTAL_META.latestVersion}) #아이실드21 #Eyeshield21`)}&url=${encodeURIComponent('https://darkrabbitkr-oss.github.io/eyeshield21/')}"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -509,17 +509,19 @@ function mount(): void {
                 <span class="spec-label">ENGLISH OVERVIEW</span>
                 <p>
                   <strong>Eyeshield 21: Tactical Football Manager (${PORTAL_META.latestVersion})</strong> is a 100% free,
-                  non-commercial fan-made 11v11 real-time American football action &amp; manager game. Play instantly in
-                  your browser (desktop or mobile) with 42 canon teams (871 players), 112 special move cut-ins, a
-                  15-chapter manga story campaign, halftime locker-room tactics, and custom All-Star teams.
+                  non-commercial fan-made 11v11 real-time American football action &amp; manager game featuring native 4K 3D
+                  HD-2D stadiums, zero-account WebRTC P2P online 1v1 PvP, aimable onside/kickoff turf physics, bouncing
+                  loose-ball &amp; tipped-pass chases, 42 canon teams (871 players), 112 special move cut-ins, and a
+                  15-chapter manga story campaign.
                 </p>
               </div>
               <div class="global-lang-col" lang="ja">
                 <span class="spec-label">日本語概要</span>
                 <p>
                   <strong>アイシールド21 タクティカル・フットボール・マネージャー (${PORTAL_META.latestVersion})</strong>
-                  は、インストール不要でブラウザから今すぐ遊べる完全無料の非公式ファンゲームです。11vs11リアルタイム試合、
-                  原作42チーム871選手、必殺技カットイン112種、15章ストーリー、監督モードを収録しています。
+                  は、インストール不要でブラウザから今すぐ遊べる完全無料の非公式ファンゲームです。4K 3D HD-2D球場、
+                  アカウント不要のWebRTCオンライン1vs1対戦、オンサイド狙い撃ち＆ルーズボール・チップボール物理、
+                  原作42チーム871選手、必殺技カットイン112種、15章ストーリーを収録しています。
                 </p>
               </div>
             </div>
@@ -549,7 +551,7 @@ function mount(): void {
     <div class="modal-backdrop" id="trailer-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-trailer-title">
       <div class="modal-panel">
         <div class="modal-bar">
-          <span class="modal-bar-title" id="modal-trailer-title">아이실드 21 공식 소개 영상 · 00:31</span>
+          <span class="modal-bar-title" id="modal-trailer-title">아이실드 21 공식 소개 영상 (${PORTAL_META.latestVersion}) · ${PORTAL_VIDEOS[0].duration}</span>
           <button class="modal-close" id="close-trailer-modal" type="button" aria-label="영상 닫기">${ICONS.close(18)}</button>
         </div>
         <div class="modal-video-wrap" id="modal-video-wrap"></div>
