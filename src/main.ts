@@ -230,7 +230,7 @@ function mount(): void {
               </div>
               <div class="spec-cell">
                 <span class="spec-label">지원 환경 · 품질 검증</span>
-                <span class="spec-value">Win · Mac · APK · Web (412 테스트)</span>
+                <span class="spec-value">Win · Mac · APK · Web (439 테스트)</span>
               </div>
             </div>
           </div>
