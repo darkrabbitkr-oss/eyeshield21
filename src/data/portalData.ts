@@ -80,23 +80,31 @@ export const PORTAL_META = {
   shortTitle: '아이실드 21',
   heroHeadline: '0.1초를 꺾는 광속의 필드.',
   heroDescription:
-    '네이티브 4K 3D HD-2D 7대 구장 · 완전 무계정 WebRTC P2P 실시간 온라인 1:1 PvP · v0.7.1 심층 실기 16건 완파 & 42팀 원작 승률 밸런스 · Madden NFL급 4구간 패스 미터·프리폼 리드 패스·3종 캐치·4단 수비 셸 위장 & Wear and Tear · 실전 둔탁 충돌 타격감 · 원작 25곡 OST · 15챕터 만화 스토리(★45) · 42팀 871명 감독 커리어를 한 번에 담았습니다.',
-  latestVersion: 'v0.7.1',
+    '신규 🏆 토너먼트 모드(4개 컵·8/16강 대진표·이변 트로피) · 전 42팀 누구나 우승 도전하는 ⚖️ 공정 밸런스(11v11 대등 정규화) & 언더독 투혼 · 네이티브 4K 3D HD-2D 7대 구장 · 완전 무계정 WebRTC P2P 온라인 1:1 PvP · Madden NFL급 패스·수비 디테일 · 15챕터 만화 스토리(★45) · 42팀 871명 감독 커리어를 한 번에 담았습니다.',
+  latestVersion: 'v0.7.2',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.1/Eyeshield21-TacticalManager-0.7.1-arm64.dmg',
-  dmgFilename: 'Eyeshield21-TacticalManager-0.7.1-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-0.7.2-arm64.dmg',
+  dmgFilename: 'Eyeshield21-TacticalManager-0.7.2-arm64.dmg',
   winSetupUrl:
-    'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.1/Eyeshield21-TacticalManager-Setup-0.7.1-x64.exe',
-  winSetupFilename: 'Eyeshield21-TacticalManager-Setup-0.7.1-x64.exe',
+    'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-Setup-0.7.2-x64.exe',
+  winSetupFilename: 'Eyeshield21-TacticalManager-Setup-0.7.2-x64.exe',
   apkDirectUrl:
-    'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.1/Eyeshield21-TacticalManager-0.7.1-android.apk',
-  apkFilename: 'Eyeshield21-TacticalManager-0.7.1-android.apk',
+    'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-0.7.2-android.apk',
+  apkFilename: 'Eyeshield21-TacticalManager-0.7.2-android.apk',
   gatekeeperCmd: 'xattr -cr "/Applications/EYESHIELD 21.app"',
   legalNotice:
     '© Riichiro Inagaki, Yusuke Murata / SHUEISHA, TV TOKYO, NAS, GALLOP',
 };
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
+  {
+    id: 'tournament-underdog-v072',
+    pillLabel: 'NEW v0.7.2 · 토너먼트 & 공정 밸런스',
+    pillTone: 'gold',
+    title: '🏆 4대 컵 토너먼트 & 42팀 누구나 우승하는 공정 밸런스',
+    description:
+      '봄 도쿄 8강·관동 챔피언십 8강·크리스마스 볼 16강·전 42팀 오픈 그랑프리 16강 시각 브래킷 대진표와 트로피 히스토리를 신설했습니다. ⚖️ 공정 밸런스 ON 시 전 42팀의 11v11 유닛 평균을 대등하게 정규화(약팀 승률 0%→50%)하고, 원작 서열 모드에서도 약팀 유저에게 「🔥 언더독 투혼」 실력 보상과 다이너스티 1.65× 유스 성장을 부여합니다.',
+  },
   {
     id: 'online-pvp-webrtc',
     pillLabel: 'NEW · 무계정 온라인 1:1 PvP',
@@ -231,18 +239,18 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 설치형 · 포터블 (.exe)',
-    version: 'v0.7.1',
+    version: 'v0.7.2',
     sizeText: 'Setup 175 MB · Portable 162 MB',
-    summary: 'v0.7.1 실기 16건 완파 · 42팀 원작 승률 밸런스 · 관전 AI 대칭화(464/464 테스트 통과) + Madden NFL급 4구간 패스 미터·리드 패스·3종 캐치·4단 수비 셸 위장 + 온라인 1:1 PvP + 4K HD-2D 7대 구장이 담긴 Windows PC용 실행 파일 2종입니다.',
+    summary: 'v0.7.2 신규 🏆 토너먼트 모드(4개 컵·8/16강 대진표·트로피) & 전 42팀 약팀 우승 ⚖️ 공정 밸런스·언더독 투혼(471/471 테스트 통과) + Madden NFL급 패스·수비 + 온라인 1:1 PvP + 4K HD-2D 7대 구장이 담긴 Windows PC용 실행 파일 2종입니다.',
     image: './media/shot_gameplay.jpg',
     actionLabel: '설치형 받기',
     actionHref:
-      'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.1/Eyeshield21-TacticalManager-Setup-0.7.1-x64.exe',
-    downloadFilename: 'Eyeshield21-TacticalManager-Setup-0.7.1-x64.exe',
+      'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-Setup-0.7.2-x64.exe',
+    downloadFilename: 'Eyeshield21-TacticalManager-Setup-0.7.2-x64.exe',
     secondaryAction: {
       label: '포터블 받기',
-      href: 'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.1/Eyeshield21-TacticalManager-Portable-0.7.1-x64.exe',
-      downloadFilename: 'Eyeshield21-TacticalManager-Portable-0.7.1-x64.exe',
+      href: 'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-Portable-0.7.2-x64.exe',
+      downloadFilename: 'Eyeshield21-TacticalManager-Portable-0.7.2-x64.exe',
     },
     external: false,
     requirement: 'Windows 10 / 11 (x64)',
@@ -253,14 +261,14 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 앱 (DMG)',
-    version: 'v0.7.1',
+    version: 'v0.7.2',
     sizeText: '176 MB',
-    summary: 'v0.7.1 실기 16건 일괄 수정 · 42팀 원작 밸런스 · 온라인 PvP 프리 스냅 마스킹 & Madden급 패스 미터·3종 캐치·4단 수비 셸 위장 + 네이티브 4K HD-2D 7대 구장이 완비된 macOS(M1~M4) 전용 패키지입니다.',
+    summary: 'v0.7.2 🏆 토너먼트 모드(4개 컵·8/16강 브래킷) & 전 42팀 ⚖️ 공정 밸런스·언더독 투혼 + Madden급 패스 미터·3종 캐치·4단 수비 셸 위장 + 네이티브 4K HD-2D 7대 구장이 완비된 macOS(M1~M4) 전용 패키지입니다.',
     image: './media/shot_onside_aim.jpg',
     actionLabel: 'DMG 받기',
     actionHref:
-      'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.1/Eyeshield21-TacticalManager-0.7.1-arm64.dmg',
-    downloadFilename: 'Eyeshield21-TacticalManager-0.7.1-arm64.dmg',
+      'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-0.7.2-arm64.dmg',
+    downloadFilename: 'Eyeshield21-TacticalManager-0.7.2-arm64.dmg',
     external: false,
     requirement: 'macOS 12+ (Apple Silicon)',
   },
@@ -270,14 +278,14 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Android APK',
     badge: 'ANDROID MOBILE',
     title: 'Android 모바일 앱 (.apk)',
-    version: 'v0.7.1',
+    version: 'v0.7.2',
     sizeText: '62 MB',
-    summary: 'v0.7.1 모바일 공중 3종 캐치 전용 버튼(점프/안전/RAC) 신설 · 16건 실기 버그 완파 · 42팀 밸런스 + 온라인 1:1 PvP + 4K HD-2D 7대 구장 및 원작 25곡 OST가 내장된 서명 APK(versionCode 57)입니다.',
+    summary: 'v0.7.2 모바일 반응형 🏆 토너먼트 대진표 · 42팀 ⚖️ 공정 밸런스 & 언더독 투혼 · 공중 3종 캐치 전용 버튼 + 온라인 1:1 PvP + 4K HD-2D 7대 구장 및 원작 25곡 OST가 내장된 서명 APK(versionCode 58)입니다.',
     image: './media/shot_pvp_online.jpg',
     actionLabel: 'APK 받기',
     actionHref:
-      'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.1/Eyeshield21-TacticalManager-0.7.1-android.apk',
-    downloadFilename: 'Eyeshield21-TacticalManager-0.7.1-android.apk',
+      'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-0.7.2-android.apk',
+    downloadFilename: 'Eyeshield21-TacticalManager-0.7.2-android.apk',
     external: false,
     requirement: 'Android 7.0+ (서명 APK)',
   },
@@ -287,9 +295,9 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web 브라우저',
     badge: 'WEB PREVIEW',
     title: '웹 브라우저 실시간 플레이',
-    version: 'v0.7.1',
-    sizeText: '즉시 실행 (온라인 1:1 PvP · 세이브 연동)',
-    summary: '가입 없이 브라우저에서 친구와 링크 하나로 1:1 온라인 대전! v0.7.1 실기 16건 수정·모바일 3종 공중 캐치 버튼·42팀 원작 밸런스·Madden급 패스 미터와 4K HD-2D 7대 구장 최신 빌드를 설치 없이 바로 플레이하세요.',
+    version: 'v0.7.2',
+    sizeText: '즉시 실행 (토너먼트 · 온라인 1:1 · 세이브 연동)',
+    summary: '원하는 42개 팀 중 아무 팀으로 토너먼트 우승 도전 & ⚖️ 공정 밸런스! v0.7.2 토너먼트 모드·언더독 투혼·온라인 1:1 PvP·4K HD-2D 7대 구장 최신 빌드를 설치 없이 바로 플레이하세요.',
     image: './media/shot_td.jpg',
     actionLabel: '웹으로 실행',
     actionHref: './play/',
@@ -299,6 +307,18 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 ];
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
+  {
+    id: 'tournament-champion-v072',
+    title: 'v0.7.2 신규 🏆 토너먼트 모드 — 4대 컵 시각 브래킷 & 언더독 우승',
+    caption: '42개 전 학교 + 커스텀 올스타로 8강·16강 브래킷 우승 도전! 이변(🔥 UPSET!) 감지, ⚖️ 공정 밸런스, 트로피 히스토리 완비',
+    image: './media/shot_tournament_v072.jpg',
+  },
+  {
+    id: 'underdog-live-v072',
+    title: 'v0.7.2 약팀 「🔥 언더독 투혼」 실전 경기 (하시라타니 vs 테이코쿠)',
+    caption: 'OVR 열세 팀으로 강호에 맞설 때 퍼펙트 패스·히트스틱 성공 시 게이지·모멘텀 자이언트 킬러 보너스와 트렌치 투혼 발동',
+    image: './media/shot_underdog_v072.jpg',
+  },
   {
     id: 'onside-aim-v061',
     title: 'v0.6.1 온사이드 킥 파워·방향 땅 맞추기 (4K 데이몬 노을)',
@@ -339,9 +359,45 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v0.7.1',
+    version: 'v0.7.2',
     date: '2026. 12. 20.',
     isLatest: true,
+    platform: 'Win .exe · macOS .dmg · Android .apk · Mobile/PC Web',
+    sizeText: 'EXE 175 MB / DMG 176 MB / APK 62 MB',
+    downloads: [
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-0.7.2-arm64.dmg',
+        filename: 'Eyeshield21-TacticalManager-0.7.2-arm64.dmg',
+        primary: true,
+      },
+      {
+        label: 'Win 설치형',
+        href: 'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-Setup-0.7.2-x64.exe',
+        filename: 'Eyeshield21-TacticalManager-Setup-0.7.2-x64.exe',
+      },
+      {
+        label: 'Win 포터블',
+        href: 'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-Portable-0.7.2-x64.exe',
+        filename: 'Eyeshield21-TacticalManager-Portable-0.7.2-x64.exe',
+      },
+      {
+        label: 'Android APK',
+        href: 'https://github.com/darkrabbitkr-oss/eyeshield21/releases/download/v0.7.2/Eyeshield21-TacticalManager-0.7.2-android.apk',
+        filename: 'Eyeshield21-TacticalManager-0.7.2-android.apk',
+      },
+    ],
+    highlights: [
+      '신규 「🏆 토너먼트 모드」 전면 신설 (TournamentEngine.ts · TournamentView.ts): 봄 도쿄대회 8강 · 관동대회 챔피언십 8강 · 크리스마스 볼 전국 16강 · 전 42팀 오픈 그랑프리 16강 4대 컵, 42개 학교 + 커스텀 올스타 3슬롯 출전, 시드 배정/완전 랜덤 추첨, 시각 브래킷 대진표(YOU/NEXT/🔥 UPSET!/OT), AI 라운드 자동 시뮬, 우승 트로피 히스토리 및 SaveManager 중도 세이브 체크포인트 완벽 연동',
+      '전 42팀 누구나 우승하는 「⚖️ 공정 밸런스」 11v11 유닛 정규화 (MatchEngine.ts · Physics.ts): 공정 밸런스 ON 시 양 팀 11인 공격·수비 유닛 평균(OVR 82 · 40야드 4.68s · 벤치 110kg · 체중 88kg · 신장 179cm · 티어·게이지·필살기 비용)을 팀 내부 에이스 서열과 포지션 개성은 유지한 채 대등하게 정규화 — 24경기 약팀 vs 강팀 실측 결과 승률 0.0%(-61.1점) → 50.0%(+1.2점, 평균 23.0 vs 21.8점) 달성',
+      '원작 서열 모드에서도 즐거운 「🔥 언더독 투혼 (Giant-Killer Momentum)」 & 다이너스티 약팀 육성 보너스: 원작 서열·신체 고증·티어 C/D 상한을 100% 유지하면서 약팀 하한선을 런타임 소프트 보정하고, 유저가 전력 열세(OVR -4 이상) 팀으로 퍼펙트 패스·히트스틱 성공 시 게이지·드라이브 모멘텀·트렌치 투혼 보상 지급(관전 AI는 0), 다이너스티 약팀 유스 성장 배수 1.65×/1.35× 적용',
+      '빠른 풀게임 · 온라인 1:1 PvP 공정 밸런스 연동 & 풀 QA 완료: 빠른 풀게임에도 ⚖️ 공정 밸런스 토글 추가, 36개 테스트 파일 471/471 유닛 테스트 100% 통과, 데스크톱 1280×800 및 모바일 390×844 Metal GPU 실기 검증 콘솔 오류 0건',
+    ],
+  },
+  {
+    version: 'v0.7.1',
+    date: '2026. 12. 20.',
+    isLatest: false,
     platform: 'Win .exe · macOS .dmg · Android .apk · Mobile/PC Web',
     sizeText: 'EXE 175 MB / DMG 176 MB / APK 62 MB',
     downloads: [
